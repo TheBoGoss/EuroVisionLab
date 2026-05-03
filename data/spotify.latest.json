@@ -1,0 +1,604 @@
+[
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Per sempre sì",
+    "artists": [
+      "Sal Da Vinci"
+    ],
+    "album": "Per sempre sì",
+    "releaseDate": "2026-02-25",
+    "popularity": 77,
+    "explicit": false,
+    "durationMs": 175121,
+    "previewUrl": null
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "spotifyUrl": "https://open.spotify.com/track/0k2NxIVax5tnGSCeruFyEL",
+    "verified": true,
+    "sourceNote": "Trovato manualmente: query corretta con Pete Parkkonen",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Liekinheitin",
+    "artists": [
+      "Linda Lampenius",
+      "Pete Parkkonen"
+    ],
+    "album": "Liekinheitin",
+    "releaseDate": "2026-01-15",
+    "popularity": 71,
+    "explicit": false,
+    "durationMs": 180479,
+    "previewUrl": null
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Ferto",
+    "artists": [
+      "Akylas"
+    ],
+    "album": "Ferto",
+    "releaseDate": "2026-02-15",
+    "popularity": 65,
+    "explicit": false,
+    "durationMs": 180000,
+    "previewUrl": null
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "My System",
+    "artists": [
+      "FELICIA"
+    ],
+    "album": "My System",
+    "releaseDate": "2026-02-06",
+    "popularity": 73,
+    "explicit": false,
+    "durationMs": 182160,
+    "previewUrl": null
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "REGARDE !",
+    "artists": [
+      "Monroe"
+    ],
+    "album": "REGARDE !",
+    "releaseDate": "2026-03-06",
+    "popularity": 63,
+    "explicit": false,
+    "durationMs": 177008,
+    "previewUrl": null
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Før Vi Går Hjem",
+    "artists": [
+      "Søren Torpegaard Lund"
+    ],
+    "album": "Før Vi Går Hjem",
+    "releaseDate": "2026-01-22",
+    "popularity": 67,
+    "explicit": false,
+    "durationMs": 174374,
+    "previewUrl": null
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Eclipse",
+    "artists": [
+      "Delta Goodrem"
+    ],
+    "album": "Eclipse",
+    "releaseDate": "2026-03-01",
+    "popularity": 62,
+    "explicit": false,
+    "durationMs": 180686,
+    "previewUrl": null
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "JALLA",
+    "artists": [
+      "Antigoni"
+    ],
+    "album": "JALLA",
+    "releaseDate": "2026-02-08",
+    "popularity": 66,
+    "explicit": false,
+    "durationMs": 179999,
+    "previewUrl": null
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Michelle",
+    "artists": [
+      "Noam Bettan",
+      "כאן - תאגיד השידור הישראלי"
+    ],
+    "album": "Michelle",
+    "releaseDate": "2026-03-05",
+    "popularity": 67,
+    "explicit": false,
+    "durationMs": 180517,
+    "previewUrl": null
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Kraj mene",
+    "artists": [
+      "Lavina"
+    ],
+    "album": "Kraj mene",
+    "releaseDate": "2026-02-02",
+    "popularity": 57,
+    "explicit": false,
+    "durationMs": 180000,
+    "previewUrl": null
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Choke Me",
+    "artists": [
+      "Alexandra Căpitănescu"
+    ],
+    "album": "Choke Me",
+    "releaseDate": "2026-02-13",
+    "popularity": 63,
+    "explicit": false,
+    "durationMs": 180725,
+    "previewUrl": null
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Bangaranga",
+    "artists": [
+      "DARA"
+    ],
+    "album": "Bangaranga",
+    "releaseDate": "2026-03-02",
+    "popularity": 64,
+    "explicit": false,
+    "durationMs": 177995,
+    "previewUrl": null
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Ridnym",
+    "artists": [
+      "Leléka"
+    ],
+    "album": "Ridnym",
+    "releaseDate": "2026-01-16",
+    "popularity": 48,
+    "explicit": false,
+    "durationMs": 178824,
+    "previewUrl": null
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Nân",
+    "artists": [
+      "Alis"
+    ],
+    "album": "Nân",
+    "releaseDate": "2025-12-05",
+    "popularity": 60,
+    "explicit": false,
+    "durationMs": 189700,
+    "previewUrl": null
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "spotifyUrl": "https://open.spotify.com/track/3X6cfvG2xgtx47V03hKxjG",
+    "verified": true,
+    "sourceNote": "Trovato manualmente: titolo Spotify CROSSROADS senza spazio",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "CROSSROADS",
+    "artists": [
+      "Daniel Žižka"
+    ],
+    "album": "CROSSROADS",
+    "releaseDate": "2026-03-11",
+    "popularity": 58,
+    "explicit": false,
+    "durationMs": 180000,
+    "previewUrl": null
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Alice",
+    "artists": [
+      "Veronica Fusaro"
+    ],
+    "album": "Looking for Connection",
+    "releaseDate": "2025-10-24",
+    "popularity": 41,
+    "explicit": false,
+    "durationMs": 180533,
+    "previewUrl": null
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Eins, Zwei, Drei",
+    "artists": [
+      "LOOK MUM NO COMPUTER"
+    ],
+    "album": "Eins, Zwei, Drei",
+    "releaseDate": "2026-03-06",
+    "popularity": 59,
+    "explicit": false,
+    "durationMs": 190780,
+    "previewUrl": null
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Bella",
+    "artists": [
+      "AIDAN"
+    ],
+    "album": "Bella",
+    "releaseDate": "2026-01-02",
+    "popularity": 57,
+    "explicit": false,
+    "durationMs": 177849,
+    "previewUrl": null
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Pray",
+    "artists": [
+      "ALICJA"
+    ],
+    "album": "Pray",
+    "releaseDate": "2026-02-05",
+    "popularity": 58,
+    "explicit": true,
+    "durationMs": 180480,
+    "previewUrl": null
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Viva, Moldova!",
+    "artists": [
+      "Satoshi"
+    ],
+    "album": "Viva, Moldova!",
+    "releaseDate": "2026-03-19",
+    "popularity": 60,
+    "explicit": false,
+    "durationMs": 174222,
+    "previewUrl": null
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Fire",
+    "artists": [
+      "Sarah Engels"
+    ],
+    "album": "Fire",
+    "releaseDate": "2026-01-30",
+    "popularity": 65,
+    "explicit": false,
+    "durationMs": 177692,
+    "previewUrl": null
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Dancing on the ice",
+    "artists": [
+      "Essyla"
+    ],
+    "album": "Dancing on the ice",
+    "releaseDate": "2026-02-20",
+    "popularity": 60,
+    "explicit": false,
+    "durationMs": 180000,
+    "previewUrl": null
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Ēnā",
+    "artists": [
+      "Atvara"
+    ],
+    "album": "Ēnā",
+    "releaseDate": "2025-11-27",
+    "popularity": 55,
+    "explicit": false,
+    "durationMs": 173000,
+    "previewUrl": null
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Paloma Rumba",
+    "artists": [
+      "Simon"
+    ],
+    "album": "Paloma Rumba",
+    "releaseDate": "2026-03-20",
+    "popularity": 56,
+    "explicit": false,
+    "durationMs": 158070,
+    "previewUrl": null
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "TANZSCHEIN",
+    "artists": [
+      "COSMÓ"
+    ],
+    "album": "TANZSCHEIN",
+    "releaseDate": "2026-02-06",
+    "popularity": 62,
+    "explicit": false,
+    "durationMs": 162548,
+    "previewUrl": null
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Too Epic To Be True",
+    "artists": [
+      "Vanilla Ninja"
+    ],
+    "album": "Too Epic To Be True / Are You Ready To Go",
+    "releaseDate": "2025-12-05",
+    "popularity": 55,
+    "explicit": false,
+    "durationMs": 179908,
+    "previewUrl": null
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Rosa",
+    "artists": [
+      "Bandidos do Cante"
+    ],
+    "album": "Festival da Canção 2026",
+    "releaseDate": "2026-01-22",
+    "popularity": 55,
+    "explicit": false,
+    "durationMs": 179991,
+    "previewUrl": null
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Ya Ya Ya",
+    "artists": [
+      "JONAS LOVV"
+    ],
+    "album": "Ya Ya Ya",
+    "releaseDate": "2026-01-26",
+    "popularity": 62,
+    "explicit": false,
+    "durationMs": 169247,
+    "previewUrl": null
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Just Go",
+    "artists": [
+      "JIVA"
+    ],
+    "album": "Just Go",
+    "releaseDate": "2026-03-10",
+    "popularity": 52,
+    "explicit": false,
+    "durationMs": 180653,
+    "previewUrl": null
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Andromeda",
+    "artists": [
+      "LELEK"
+    ],
+    "album": "Andromeda",
+    "releaseDate": "2026-01-09",
+    "popularity": 61,
+    "explicit": false,
+    "durationMs": 179999,
+    "previewUrl": null
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "On Replay",
+    "artists": [
+      "Bzikebi"
+    ],
+    "album": "On Replay",
+    "releaseDate": "2026-03-12",
+    "popularity": 59,
+    "explicit": false,
+    "durationMs": 187480,
+    "previewUrl": null
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "spotifyUrl": "https://open.spotify.com/track/1av4wp2KoCwn9P151n45WV",
+    "verified": true,
+    "sourceNote": "Trovato manualmente: artista corretto Lion Ceccah",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Sólo Quiero Más",
+    "artists": [
+      "Lion Ceccah"
+    ],
+    "album": "Sólo Quiero Más",
+    "releaseDate": "2026-02-06",
+    "popularity": 56,
+    "explicit": false,
+    "durationMs": 182000,
+    "previewUrl": null
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Mother Nature",
+    "artists": [
+      "Eva Marija"
+    ],
+    "album": "Mother Nature",
+    "releaseDate": "2025-12-12",
+    "popularity": 59,
+    "explicit": false,
+    "durationMs": 178893,
+    "previewUrl": null
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "verified": true,
+    "sourceNote": null,
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Nova Zora (Eurovision 2026)",
+    "artists": [
+      "Tamara Živković"
+    ],
+    "album": "Nova Zora (Eurovision 2026)",
+    "releaseDate": "2026-03-08",
+    "popularity": 58,
+    "explicit": false,
+    "durationMs": 171562,
+    "previewUrl": null
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "spotifyUrl": "https://open.spotify.com/track/5fYAsg12ms7UkZLtEmS4J6",
+    "verified": true,
+    "sourceNote": "Trovato manualmente: artista Spotify Senhit, Boy George",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "name": "Superstar",
+    "artists": [
+      "Senhit",
+      "Boy George"
+    ],
+    "album": "Superstar",
+    "releaseDate": "2026-03-06",
+    "popularity": 55,
+    "explicit": false,
+    "durationMs": 189674,
+    "previewUrl": null
+  }
+]

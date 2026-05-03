@@ -1,0 +1,658 @@
+{
+  "status": "BACKTEST_HISTORY_READY",
+  "note": "Dataset storico reale caricato. Mancano ancora ranking giuria/televoto e confronto con predizioni storiche.",
+  "totals": {
+    "rows": 77,
+    "years": 3,
+    "finalistsByYear": {
+      "2023": 26,
+      "2024": 25,
+      "2025": 26
+    }
+  },
+  "summaryByYear": [
+    {
+      "year": 2025,
+      "finalists": 26,
+      "winner": "Austria",
+      "winnerPoints": 436,
+      "top3": [
+        "Austria",
+        "Israel",
+        "Estonia"
+      ],
+      "top5": [
+        "Austria",
+        "Israel",
+        "Estonia",
+        "Sweden",
+        "Italy"
+      ],
+      "top10": [
+        "Austria",
+        "Israel",
+        "Estonia",
+        "Sweden",
+        "Italy",
+        "Greece",
+        "France",
+        "Albania",
+        "Ukraine",
+        "Switzerland"
+      ],
+      "averagePoints": 167.31,
+      "lowestPoints": 27
+    },
+    {
+      "year": 2024,
+      "finalists": 25,
+      "winner": "Switzerland",
+      "winnerPoints": 591,
+      "top3": [
+        "Switzerland",
+        "Croatia",
+        "Ukraine"
+      ],
+      "top5": [
+        "Switzerland",
+        "Croatia",
+        "Ukraine",
+        "France",
+        "Israel"
+      ],
+      "top10": [
+        "Switzerland",
+        "Croatia",
+        "Ukraine",
+        "France",
+        "Israel",
+        "Ireland",
+        "Italy",
+        "Armenia",
+        "Sweden",
+        "Portugal"
+      ],
+      "averagePoints": 174,
+      "lowestPoints": 16
+    },
+    {
+      "year": 2023,
+      "finalists": 26,
+      "winner": "Sweden",
+      "winnerPoints": 583,
+      "top3": [
+        "Sweden",
+        "Finland",
+        "Israel"
+      ],
+      "top5": [
+        "Sweden",
+        "Finland",
+        "Israel",
+        "Italy",
+        "Norway"
+      ],
+      "top10": [
+        "Sweden",
+        "Finland",
+        "Israel",
+        "Italy",
+        "Norway",
+        "Ukraine",
+        "Belgium",
+        "Estonia",
+        "Australia",
+        "Czechia"
+      ],
+      "averagePoints": 167.31,
+      "lowestPoints": 18
+    }
+  ],
+  "recurringFinalists": [
+    {
+      "country": "Israel",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 2,
+      "worstRank": 5,
+      "averageRank": 3.33,
+      "top5Count": 3,
+      "top10Count": 3,
+      "totalPoints": 1094,
+      "averagePoints": 364.67
+    },
+    {
+      "country": "Sweden",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 1,
+      "worstRank": 9,
+      "averageRank": 4.67,
+      "top5Count": 2,
+      "top10Count": 3,
+      "totalPoints": 1078,
+      "averagePoints": 359.33
+    },
+    {
+      "country": "Italy",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 4,
+      "worstRank": 7,
+      "averageRank": 5.33,
+      "top5Count": 2,
+      "top10Count": 3,
+      "totalPoints": 874,
+      "averagePoints": 291.33
+    },
+    {
+      "country": "Ukraine",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 3,
+      "worstRank": 9,
+      "averageRank": 6,
+      "top5Count": 1,
+      "top10Count": 3,
+      "totalPoints": 914,
+      "averagePoints": 304.67
+    },
+    {
+      "country": "France",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 4,
+      "worstRank": 16,
+      "averageRank": 9,
+      "top5Count": 1,
+      "top10Count": 2,
+      "totalPoints": 779,
+      "averagePoints": 259.67
+    },
+    {
+      "country": "Estonia",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 3,
+      "worstRank": 20,
+      "averageRank": 10.33,
+      "top5Count": 1,
+      "top10Count": 2,
+      "totalPoints": 561,
+      "averagePoints": 187
+    },
+    {
+      "country": "Switzerland",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 1,
+      "worstRank": 20,
+      "averageRank": 10.33,
+      "top5Count": 1,
+      "top10Count": 2,
+      "totalPoints": 897,
+      "averagePoints": 299
+    },
+    {
+      "country": "Croatia",
+      "appearances": 2,
+      "years": [
+        2024,
+        2023
+      ],
+      "bestRank": 2,
+      "worstRank": 13,
+      "averageRank": 7.5,
+      "top5Count": 1,
+      "top10Count": 1,
+      "totalPoints": 670,
+      "averagePoints": 335
+    },
+    {
+      "country": "Finland",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 2,
+      "worstRank": 19,
+      "averageRank": 10.67,
+      "top5Count": 1,
+      "top10Count": 1,
+      "totalPoints": 760,
+      "averagePoints": 253.33
+    },
+    {
+      "country": "Austria",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 1,
+      "worstRank": 24,
+      "averageRank": 13.33,
+      "top5Count": 1,
+      "top10Count": 1,
+      "totalPoints": 580,
+      "averagePoints": 193.33
+    },
+    {
+      "country": "Norway",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 5,
+      "worstRank": 25,
+      "averageRank": 16,
+      "top5Count": 1,
+      "top10Count": 1,
+      "totalPoints": 373,
+      "averagePoints": 124.33
+    },
+    {
+      "country": "Ireland",
+      "appearances": 1,
+      "years": [
+        2024
+      ],
+      "bestRank": 6,
+      "worstRank": 6,
+      "averageRank": 6,
+      "top5Count": 0,
+      "top10Count": 1,
+      "totalPoints": 278,
+      "averagePoints": 278
+    },
+    {
+      "country": "Belgium",
+      "appearances": 1,
+      "years": [
+        2023
+      ],
+      "bestRank": 7,
+      "worstRank": 7,
+      "averageRank": 7,
+      "top5Count": 0,
+      "top10Count": 1,
+      "totalPoints": 182,
+      "averagePoints": 182
+    },
+    {
+      "country": "Greece",
+      "appearances": 2,
+      "years": [
+        2025,
+        2024
+      ],
+      "bestRank": 6,
+      "worstRank": 11,
+      "averageRank": 8.5,
+      "top5Count": 0,
+      "top10Count": 1,
+      "totalPoints": 357,
+      "averagePoints": 178.5
+    },
+    {
+      "country": "Australia",
+      "appearances": 1,
+      "years": [
+        2023
+      ],
+      "bestRank": 9,
+      "worstRank": 9,
+      "averageRank": 9,
+      "top5Count": 0,
+      "top10Count": 1,
+      "totalPoints": 151,
+      "averagePoints": 151
+    },
+    {
+      "country": "Czechia",
+      "appearances": 1,
+      "years": [
+        2023
+      ],
+      "bestRank": 10,
+      "worstRank": 10,
+      "averageRank": 10,
+      "top5Count": 0,
+      "top10Count": 1,
+      "totalPoints": 129,
+      "averagePoints": 129
+    },
+    {
+      "country": "Armenia",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 8,
+      "worstRank": 20,
+      "averageRank": 14,
+      "top5Count": 0,
+      "top10Count": 1,
+      "totalPoints": 377,
+      "averagePoints": 125.67
+    },
+    {
+      "country": "Albania",
+      "appearances": 2,
+      "years": [
+        2025,
+        2023
+      ],
+      "bestRank": 8,
+      "worstRank": 22,
+      "averageRank": 15,
+      "top5Count": 0,
+      "top10Count": 1,
+      "totalPoints": 294,
+      "averagePoints": 147
+    },
+    {
+      "country": "Portugal",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 10,
+      "worstRank": 23,
+      "averageRank": 18,
+      "top5Count": 0,
+      "top10Count": 1,
+      "totalPoints": 261,
+      "averagePoints": 87
+    },
+    {
+      "country": "Netherlands",
+      "appearances": 1,
+      "years": [
+        2025
+      ],
+      "bestRank": 12,
+      "worstRank": 12,
+      "averageRank": 12,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 175,
+      "averagePoints": 175
+    },
+    {
+      "country": "Cyprus",
+      "appearances": 2,
+      "years": [
+        2024,
+        2023
+      ],
+      "bestRank": 12,
+      "worstRank": 15,
+      "averageRank": 13.5,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 204,
+      "averagePoints": 102
+    },
+    {
+      "country": "Lithuania",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 11,
+      "worstRank": 16,
+      "averageRank": 13.67,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 313,
+      "averagePoints": 104.33
+    },
+    {
+      "country": "Latvia",
+      "appearances": 2,
+      "years": [
+        2025,
+        2024
+      ],
+      "bestRank": 13,
+      "worstRank": 16,
+      "averageRank": 14.5,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 222,
+      "averagePoints": 111
+    },
+    {
+      "country": "Poland",
+      "appearances": 2,
+      "years": [
+        2025,
+        2023
+      ],
+      "bestRank": 14,
+      "worstRank": 19,
+      "averageRank": 16.5,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 249,
+      "averagePoints": 124.5
+    },
+    {
+      "country": "Malta",
+      "appearances": 1,
+      "years": [
+        2025
+      ],
+      "bestRank": 17,
+      "worstRank": 17,
+      "averageRank": 17,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 91,
+      "averagePoints": 91
+    },
+    {
+      "country": "Luxembourg",
+      "appearances": 2,
+      "years": [
+        2025,
+        2024
+      ],
+      "bestRank": 13,
+      "worstRank": 22,
+      "averageRank": 17.5,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 150,
+      "averagePoints": 75
+    },
+    {
+      "country": "Germany",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 12,
+      "worstRank": 26,
+      "averageRank": 17.67,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 286,
+      "averagePoints": 95.33
+    },
+    {
+      "country": "Moldova",
+      "appearances": 1,
+      "years": [
+        2023
+      ],
+      "bestRank": 18,
+      "worstRank": 18,
+      "averageRank": 18,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 96,
+      "averagePoints": 96
+    },
+    {
+      "country": "Serbia",
+      "appearances": 2,
+      "years": [
+        2024,
+        2023
+      ],
+      "bestRank": 17,
+      "worstRank": 24,
+      "averageRank": 20.5,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 84,
+      "averagePoints": 42
+    },
+    {
+      "country": "United Kingdom",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 18,
+      "worstRank": 25,
+      "averageRank": 20.67,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 158,
+      "averagePoints": 52.67
+    },
+    {
+      "country": "Spain",
+      "appearances": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "bestRank": 17,
+      "worstRank": 24,
+      "averageRank": 21,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 167,
+      "averagePoints": 55.67
+    },
+    {
+      "country": "Georgia",
+      "appearances": 1,
+      "years": [
+        2024
+      ],
+      "bestRank": 21,
+      "worstRank": 21,
+      "averageRank": 21,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 34,
+      "averagePoints": 34
+    },
+    {
+      "country": "Slovenia",
+      "appearances": 2,
+      "years": [
+        2024,
+        2023
+      ],
+      "bestRank": 21,
+      "worstRank": 23,
+      "averageRank": 22,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 105,
+      "averagePoints": 52.5
+    },
+    {
+      "country": "Denmark",
+      "appearances": 1,
+      "years": [
+        2025
+      ],
+      "bestRank": 23,
+      "worstRank": 23,
+      "averageRank": 23,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 47,
+      "averagePoints": 47
+    },
+    {
+      "country": "Iceland",
+      "appearances": 1,
+      "years": [
+        2025
+      ],
+      "bestRank": 25,
+      "worstRank": 25,
+      "averageRank": 25,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 33,
+      "averagePoints": 33
+    },
+    {
+      "country": "San Marino",
+      "appearances": 1,
+      "years": [
+        2025
+      ],
+      "bestRank": 26,
+      "worstRank": 26,
+      "averageRank": 26,
+      "top5Count": 0,
+      "top10Count": 0,
+      "totalPoints": 27,
+      "averagePoints": 27
+    }
+  ]
+}

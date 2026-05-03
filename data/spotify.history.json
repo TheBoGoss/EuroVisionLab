@@ -1,0 +1,4238 @@
+[
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-27T06:08:49.631Z",
+    "popularity": 78
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-27T06:08:49.631Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-27T06:08:49.631Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-27T06:08:49.631Z",
+    "popularity": 74
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-27T06:08:49.631Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-27T06:08:49.631Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-27T06:08:49.631Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-27T06:08:49.631Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-27T06:08:49.631Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-27T06:08:49.631Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-27T06:08:49.631Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-27T06:08:49.631Z",
+    "popularity": 65
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-27T06:08:49.631Z",
+    "popularity": 57
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-27T06:08:49.631Z",
+    "popularity": 62
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-27T06:08:49.631Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-27T06:11:24.182Z",
+    "popularity": 78
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-27T06:11:24.182Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-27T06:11:24.182Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-27T06:11:24.182Z",
+    "popularity": 74
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-27T06:11:24.182Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-27T06:11:24.182Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-27T06:11:24.182Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-27T06:11:24.182Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-27T06:11:24.182Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-27T06:11:24.182Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-27T06:11:24.182Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-27T06:11:24.182Z",
+    "popularity": 65
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-27T06:11:24.182Z",
+    "popularity": 57
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-27T06:11:24.182Z",
+    "popularity": 62
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-27T06:11:24.182Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-27T06:20:47.007Z",
+    "popularity": 78
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-27T06:20:47.007Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-27T06:20:47.007Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-27T06:20:47.007Z",
+    "popularity": 74
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-27T06:20:47.007Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-27T06:20:47.007Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-27T06:20:47.007Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-27T06:20:47.007Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-27T06:20:47.007Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-27T06:20:47.007Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-27T06:20:47.007Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-27T06:20:47.007Z",
+    "popularity": 65
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-27T06:20:47.007Z",
+    "popularity": 57
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-27T06:20:47.007Z",
+    "popularity": 62
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-27T06:20:47.007Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-27T06:25:59.326Z",
+    "popularity": 78
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-27T06:25:59.326Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-27T06:25:59.326Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-27T06:25:59.326Z",
+    "popularity": 74
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-27T06:25:59.326Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-27T06:25:59.326Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-27T06:25:59.326Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-27T06:25:59.326Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-27T06:25:59.326Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-27T06:25:59.326Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-27T06:25:59.326Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-27T06:25:59.326Z",
+    "popularity": 65
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-27T06:25:59.326Z",
+    "popularity": 57
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-27T06:25:59.326Z",
+    "popularity": 62
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-27T06:25:59.326Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-27T06:43:25.308Z",
+    "popularity": 78
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-27T06:43:25.308Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-27T06:43:25.308Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-27T06:43:25.308Z",
+    "popularity": 74
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-27T06:43:25.308Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-27T06:43:25.308Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-27T06:43:25.308Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-27T06:43:25.308Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-27T06:43:25.308Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-27T06:43:25.308Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-27T06:43:25.308Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-27T06:43:25.308Z",
+    "popularity": 65
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-27T06:43:25.308Z",
+    "popularity": 57
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-27T06:43:25.308Z",
+    "popularity": 62
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-27T06:43:25.308Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-27T06:49:21.708Z",
+    "popularity": 78
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-27T06:49:21.708Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-27T06:49:21.708Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-27T06:49:21.708Z",
+    "popularity": 74
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-27T06:49:21.708Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-27T06:49:21.708Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-27T06:49:21.708Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-27T06:49:21.708Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-27T06:49:21.708Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-27T06:49:21.708Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-27T06:49:21.708Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-27T06:49:21.708Z",
+    "popularity": 65
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-27T06:49:21.708Z",
+    "popularity": 57
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-27T06:49:21.708Z",
+    "popularity": 62
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-27T06:49:21.708Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-27T06:54:33.083Z",
+    "popularity": 78
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-27T06:54:33.083Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-27T06:54:33.083Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-27T06:54:33.083Z",
+    "popularity": 74
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-27T06:54:33.083Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-27T06:54:33.083Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-27T06:54:33.083Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-27T06:54:33.083Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-27T06:54:33.083Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-27T06:54:33.083Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-27T06:54:33.083Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-27T06:54:33.083Z",
+    "popularity": 65
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-27T06:54:33.083Z",
+    "popularity": 57
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-27T06:54:33.083Z",
+    "popularity": 62
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-27T06:54:33.083Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-27T07:02:42.712Z",
+    "popularity": 78
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-27T07:02:42.712Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-27T07:02:42.712Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-27T07:02:42.712Z",
+    "popularity": 74
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-27T07:02:42.712Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-27T07:02:42.712Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-27T07:02:42.712Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-27T07:02:42.712Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-27T07:02:42.712Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-27T07:02:42.712Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-27T07:02:42.712Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-27T07:02:42.712Z",
+    "popularity": 65
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-27T07:02:42.712Z",
+    "popularity": 57
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-27T07:02:42.712Z",
+    "popularity": 62
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-27T07:02:42.712Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-27T07:05:17.784Z",
+    "popularity": 78
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-27T07:05:17.784Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-27T07:05:17.784Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-27T07:05:17.784Z",
+    "popularity": 74
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-27T07:05:17.784Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-27T07:05:17.784Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-27T07:05:17.784Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-27T07:05:17.784Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-27T07:05:17.784Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-27T07:05:17.784Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-27T07:05:17.784Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-27T07:05:17.784Z",
+    "popularity": 65
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-27T07:05:17.784Z",
+    "popularity": 57
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-27T07:05:17.784Z",
+    "popularity": 62
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-27T07:05:17.784Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-27T07:15:54.979Z",
+    "popularity": 78
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-27T07:15:54.979Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-27T07:15:54.979Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-27T07:15:54.979Z",
+    "popularity": 74
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-27T07:15:54.979Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-27T07:15:54.979Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-27T07:15:54.979Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-27T07:15:54.979Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-27T07:15:54.979Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-27T07:15:54.979Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-27T07:15:54.979Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-27T07:15:54.979Z",
+    "popularity": 65
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-27T07:15:54.979Z",
+    "popularity": 57
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-27T07:15:54.979Z",
+    "popularity": 62
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-27T07:15:54.979Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 78
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 74
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 65
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 60
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-27T07:33:37.820Z",
+    "popularity": 58
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 78
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 74
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 65
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 60
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 58
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 56
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 58
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "fetchedAt": "2026-04-27T07:43:10.056Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 78
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 74
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 65
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 60
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 58
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 56
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 58
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "fetchedAt": "2026-04-27T07:44:02.992Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 77
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 73
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 64
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 60
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 58
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 56
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 58
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "fetchedAt": "2026-04-28T14:53:20.865Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 77
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 73
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 64
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 60
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 58
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 56
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 58
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "fetchedAt": "2026-04-28T14:58:20.724Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 77
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 73
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 64
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 60
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 58
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 56
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 58
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "fetchedAt": "2026-04-28T15:03:20.675Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 77
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 73
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 64
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 60
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 58
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 56
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 58
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "fetchedAt": "2026-04-28T15:08:20.535Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 77
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 73
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 64
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 60
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 58
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 56
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 58
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "fetchedAt": "2026-04-28T15:13:20.573Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 77
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 73
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 64
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 60
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 58
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 56
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 58
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "fetchedAt": "2026-04-28T15:18:20.503Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 77
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 73
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 64
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 60
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 58
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 56
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 58
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "fetchedAt": "2026-04-28T15:23:24.901Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 77
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 73
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 64
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 60
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 58
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 56
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 58
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "fetchedAt": "2026-04-28T15:28:20.735Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 77
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 73
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 64
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 60
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 58
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 56
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 58
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "fetchedAt": "2026-04-28T15:33:20.619Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 77
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 73
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 64
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 60
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 58
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 56
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 58
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "fetchedAt": "2026-04-28T15:38:20.949Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 77
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 73
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 64
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 60
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 58
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 56
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 58
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "fetchedAt": "2026-04-28T15:43:20.561Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 77
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 73
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 64
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 60
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 58
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 56
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 58
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "fetchedAt": "2026-04-28T15:48:20.998Z",
+    "popularity": 55
+  },
+  {
+    "country": "Italia",
+    "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 77
+  },
+  {
+    "country": "Finlandia",
+    "spotifyTrackId": "0k2NxIVax5tnGSCeruFyEL",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 71
+  },
+  {
+    "country": "Grecia",
+    "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 65
+  },
+  {
+    "country": "Svezia",
+    "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 73
+  },
+  {
+    "country": "Francia",
+    "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 63
+  },
+  {
+    "country": "Danimarca",
+    "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 67
+  },
+  {
+    "country": "Australia",
+    "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 62
+  },
+  {
+    "country": "Cipro",
+    "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 66
+  },
+  {
+    "country": "Israele",
+    "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 67
+  },
+  {
+    "country": "Serbia",
+    "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 57
+  },
+  {
+    "country": "Romania",
+    "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 63
+  },
+  {
+    "country": "Bulgaria",
+    "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 64
+  },
+  {
+    "country": "Ucraina",
+    "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 48
+  },
+  {
+    "country": "Albania",
+    "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 60
+  },
+  {
+    "country": "Rep Ceca",
+    "spotifyTrackId": "3X6cfvG2xgtx47V03hKxjG",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 58
+  },
+  {
+    "country": "Svizzera",
+    "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 41
+  },
+  {
+    "country": "Gran Bretagna",
+    "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 59
+  },
+  {
+    "country": "Malta",
+    "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 57
+  },
+  {
+    "country": "Polonia",
+    "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 58
+  },
+  {
+    "country": "Moldova",
+    "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 60
+  },
+  {
+    "country": "Germania",
+    "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 65
+  },
+  {
+    "country": "Belgio",
+    "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 60
+  },
+  {
+    "country": "Lettonia",
+    "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 55
+  },
+  {
+    "country": "Armenia",
+    "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 56
+  },
+  {
+    "country": "Austria",
+    "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 62
+  },
+  {
+    "country": "Estonia",
+    "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 55
+  },
+  {
+    "country": "Portogallo",
+    "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 55
+  },
+  {
+    "country": "Norvegia",
+    "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 62
+  },
+  {
+    "country": "Azerbaijan",
+    "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 52
+  },
+  {
+    "country": "Croazia",
+    "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 61
+  },
+  {
+    "country": "Georgia",
+    "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 59
+  },
+  {
+    "country": "Lituania",
+    "spotifyTrackId": "1av4wp2KoCwn9P151n45WV",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 56
+  },
+  {
+    "country": "Lussemburgo",
+    "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 59
+  },
+  {
+    "country": "Montenegro",
+    "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 58
+  },
+  {
+    "country": "San Marino",
+    "spotifyTrackId": "5fYAsg12ms7UkZLtEmS4J6",
+    "fetchedAt": "2026-04-28T15:53:23.428Z",
+    "popularity": 55
+  }
+]

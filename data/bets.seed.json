@@ -1,0 +1,92 @@
+[
+  {
+    "country": "ITALIA",
+    "oddsTop3": 4,
+    "oddsTop5": 3,
+    "oddsTop10": 1.57
+  },
+  {
+    "country": "FINLANDIA",
+    "oddsTop3": 1.45,
+    "oddsTop5": 1.28,
+    "oddsTop10": 1.15
+  },
+  {
+    "country": "GRECIA",
+    "oddsTop3": 3,
+    "oddsTop5": 1.8,
+    "oddsTop10": 1.4
+  },
+  {
+    "country": "SVEZIA",
+    "oddsTop3": 4.5,
+    "oddsTop5": 3,
+    "oddsTop10": 1.38
+  },
+  {
+    "country": "SERBIA",
+    "oddsTop3": 25,
+    "oddsTop5": 16,
+    "oddsTop10": 7.5
+  },
+  {
+    "country": "FRANCIA",
+    "oddsTop3": 2.4,
+    "oddsTop5": 1.85,
+    "oddsTop10": 1.28
+  },
+  {
+    "country": "CIPRO",
+    "oddsTop3": 25,
+    "oddsTop5": 12,
+    "oddsTop10": 2.5
+  },
+  {
+    "country": "BULGARIA",
+    "oddsTop3": 25,
+    "oddsTop5": 16,
+    "oddsTop10": 2.75
+  },
+  {
+    "country": "DANIMARCA",
+    "oddsTop3": 5,
+    "oddsTop5": 2,
+    "oddsTop10": 1.3
+  },
+  {
+    "country": "AUSTRALIA",
+    "oddsTop3": 9,
+    "oddsTop5": 4.5,
+    "oddsTop10": 1.3
+  },
+  {
+    "country": "ISRAELE",
+    "oddsTop3": 4.5,
+    "oddsTop5": 1.9,
+    "oddsTop10": 1.22
+  },
+  {
+    "country": "ROMANIA",
+    "oddsTop3": 7.5,
+    "oddsTop5": 3.75,
+    "oddsTop10": 1.6
+  },
+  {
+    "country": "MALTA",
+    "oddsTop3": 16,
+    "oddsTop5": 9,
+    "oddsTop10": 3.75
+  },
+  {
+    "country": "AUSTRIA",
+    "oddsTop3": 50,
+    "oddsTop5": 25,
+    "oddsTop10": 9
+  },
+  {
+    "country": "PORTOGALLO",
+    "oddsTop3": 33,
+    "oddsTop5": 25,
+    "oddsTop10": 16
+  }
+]

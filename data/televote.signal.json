@@ -1,0 +1,562 @@
+[
+  {
+    "country": "Italia",
+    "youtubeScore": 51.95,
+    "spotifyScore": 100,
+    "youtubeGrowthPercent": 10.6605,
+    "youtubeEngagementPercent": 1.3887,
+    "youtubeViews": 1186769,
+    "spotifyPopularity": 77,
+    "components": {
+      "youtubeScoreComponent": 51.95,
+      "spotifyScoreComponent": 100,
+      "growthComponent": 100,
+      "engagementComponent": 4.42
+    },
+    "televoteSignalScore": 68.82
+  },
+  {
+    "country": "Grecia",
+    "youtubeScore": 63.56,
+    "spotifyScore": 66.67,
+    "youtubeGrowthPercent": 4.81,
+    "youtubeEngagementPercent": 2.667,
+    "youtubeViews": 2361914,
+    "spotifyPopularity": 65,
+    "components": {
+      "youtubeScoreComponent": 63.56,
+      "spotifyScoreComponent": 66.67,
+      "growthComponent": 42.28,
+      "engagementComponent": 88.81
+    },
+    "televoteSignalScore": 65.05
+  },
+  {
+    "country": "Romania",
+    "youtubeScore": 51.74,
+    "spotifyScore": 61.11,
+    "youtubeGrowthPercent": 7.267,
+    "youtubeEngagementPercent": 2.6568,
+    "youtubeViews": 1100785,
+    "spotifyPopularity": 63,
+    "components": {
+      "youtubeScoreComponent": 51.74,
+      "spotifyScoreComponent": 61.11,
+      "growthComponent": 66.52,
+      "engagementComponent": 88.14
+    },
+    "televoteSignalScore": 60.14
+  },
+  {
+    "country": "Finlandia",
+    "youtubeScore": 56.03,
+    "spotifyScore": 83.33,
+    "youtubeGrowthPercent": 4.5318,
+    "youtubeEngagementPercent": 1.5401,
+    "youtubeViews": 2907492,
+    "spotifyPopularity": 71,
+    "components": {
+      "youtubeScoreComponent": 56.03,
+      "spotifyScoreComponent": 83.33,
+      "growthComponent": 39.53,
+      "engagementComponent": 14.41
+    },
+    "televoteSignalScore": 59.77
+  },
+  {
+    "country": "Bulgaria",
+    "youtubeScore": 50.72,
+    "spotifyScore": 63.89,
+    "youtubeGrowthPercent": 7.9615,
+    "youtubeEngagementPercent": 2.3453,
+    "youtubeViews": 1105484,
+    "spotifyPopularity": 64,
+    "components": {
+      "youtubeScoreComponent": 50.72,
+      "spotifyScoreComponent": 63.89,
+      "growthComponent": 73.37,
+      "engagementComponent": 67.57
+    },
+    "televoteSignalScore": 59.28
+  },
+  {
+    "country": "Israele",
+    "youtubeScore": 57.44,
+    "spotifyScore": 72.22,
+    "youtubeGrowthPercent": 3.9465,
+    "youtubeEngagementPercent": 2.0285,
+    "youtubeViews": 2903346,
+    "spotifyPopularity": 67,
+    "components": {
+      "youtubeScoreComponent": 57.44,
+      "spotifyScoreComponent": 72.22,
+      "growthComponent": 33.76,
+      "engagementComponent": 46.66
+    },
+    "televoteSignalScore": 59.17
+  },
+  {
+    "country": "Cipro",
+    "youtubeScore": 64.54,
+    "spotifyScore": 69.44,
+    "youtubeGrowthPercent": 2.8242,
+    "youtubeEngagementPercent": 1.3218,
+    "youtubeViews": 4868333,
+    "spotifyPopularity": 66,
+    "components": {
+      "youtubeScoreComponent": 64.54,
+      "spotifyScoreComponent": 69.44,
+      "growthComponent": 22.68,
+      "engagementComponent": 0
+    },
+    "televoteSignalScore": 55.62
+  },
+  {
+    "country": "Svezia",
+    "youtubeScore": 33.38,
+    "spotifyScore": 88.89,
+    "youtubeGrowthPercent": 4.5924,
+    "youtubeEngagementPercent": 1.8077,
+    "youtubeViews": 1363032,
+    "spotifyPopularity": 73,
+    "components": {
+      "youtubeScoreComponent": 33.38,
+      "spotifyScoreComponent": 88.89,
+      "growthComponent": 40.13,
+      "engagementComponent": 32.08
+    },
+    "televoteSignalScore": 53.35
+  },
+  {
+    "country": "Danimarca",
+    "youtubeScore": 44.4,
+    "spotifyScore": 72.22,
+    "youtubeGrowthPercent": 4.1684,
+    "youtubeEngagementPercent": 1.4153,
+    "youtubeViews": 2484983,
+    "spotifyPopularity": 67,
+    "components": {
+      "youtubeScoreComponent": 44.4,
+      "spotifyScoreComponent": 72.22,
+      "growthComponent": 35.95,
+      "engagementComponent": 6.17
+    },
+    "televoteSignalScore": 49.47
+  },
+  {
+    "country": "Serbia",
+    "youtubeScore": 45.26,
+    "spotifyScore": 44.44,
+    "youtubeGrowthPercent": 4.0473,
+    "youtubeEngagementPercent": 2.8365,
+    "youtubeViews": 1427279,
+    "spotifyPopularity": 57,
+    "components": {
+      "youtubeScoreComponent": 45.26,
+      "spotifyScoreComponent": 44.44,
+      "growthComponent": 34.75,
+      "engagementComponent": 100
+    },
+    "televoteSignalScore": 49.4
+  },
+  {
+    "country": "Francia",
+    "youtubeScore": 39.51,
+    "spotifyScore": 61.11,
+    "youtubeGrowthPercent": 4.103,
+    "youtubeEngagementPercent": 1.4724,
+    "youtubeViews": 2166858,
+    "spotifyPopularity": 63,
+    "components": {
+      "youtubeScoreComponent": 39.51,
+      "spotifyScoreComponent": 61.11,
+      "growthComponent": 35.3,
+      "engagementComponent": 9.94
+    },
+    "televoteSignalScore": 43.69
+  },
+  {
+    "country": "Moldova",
+    "youtubeScore": 34.02,
+    "spotifyScore": 52.78,
+    "youtubeGrowthPercent": 1.7734,
+    "youtubeEngagementPercent": 2.6336,
+    "youtubeViews": 941828,
+    "spotifyPopularity": 60,
+    "components": {
+      "youtubeScoreComponent": 34.02,
+      "spotifyScoreComponent": 52.78,
+      "growthComponent": 12.32,
+      "engagementComponent": 86.6
+    },
+    "televoteSignalScore": 43.67
+  },
+  {
+    "country": "Albania",
+    "youtubeScore": 34.37,
+    "spotifyScore": 52.78,
+    "youtubeGrowthPercent": 1.6697,
+    "youtubeEngagementPercent": 2.3619,
+    "youtubeViews": 1194899,
+    "spotifyPopularity": 60,
+    "components": {
+      "youtubeScoreComponent": 34.37,
+      "spotifyScoreComponent": 52.78,
+      "growthComponent": 11.29,
+      "engagementComponent": 68.67
+    },
+    "televoteSignalScore": 41.94
+  },
+  {
+    "country": "Austria",
+    "youtubeScore": 27.72,
+    "spotifyScore": 58.33,
+    "youtubeGrowthPercent": 7.7444,
+    "youtubeEngagementPercent": 1.5636,
+    "youtubeViews": 617817,
+    "spotifyPopularity": 62,
+    "components": {
+      "youtubeScoreComponent": 27.72,
+      "spotifyScoreComponent": 58.33,
+      "growthComponent": 71.23,
+      "engagementComponent": 15.96
+    },
+    "televoteSignalScore": 41.61
+  },
+  {
+    "country": "Australia",
+    "youtubeScore": 29.19,
+    "spotifyScore": 58.33,
+    "youtubeGrowthPercent": 3.614,
+    "youtubeEngagementPercent": 1.9091,
+    "youtubeViews": 1323097,
+    "spotifyPopularity": 62,
+    "components": {
+      "youtubeScoreComponent": 29.19,
+      "spotifyScoreComponent": 58.33,
+      "growthComponent": 30.48,
+      "engagementComponent": 38.77
+    },
+    "televoteSignalScore": 40.48
+  },
+  {
+    "country": "Malta",
+    "youtubeScore": 28.68,
+    "spotifyScore": 44.44,
+    "youtubeGrowthPercent": 6.6816,
+    "youtubeEngagementPercent": 2.2017,
+    "youtubeViews": 436030,
+    "spotifyPopularity": 57,
+    "components": {
+      "youtubeScoreComponent": 28.68,
+      "spotifyScoreComponent": 44.44,
+      "growthComponent": 60.74,
+      "engagementComponent": 58.09
+    },
+    "televoteSignalScore": 40.34
+  },
+  {
+    "country": "Croazia",
+    "youtubeScore": 25.22,
+    "spotifyScore": 55.56,
+    "youtubeGrowthPercent": 1.9494,
+    "youtubeEngagementPercent": 2.3637,
+    "youtubeViews": 622191,
+    "spotifyPopularity": 61,
+    "components": {
+      "youtubeScoreComponent": 25.22,
+      "spotifyScoreComponent": 55.56,
+      "growthComponent": 14.05,
+      "engagementComponent": 68.79
+    },
+    "televoteSignalScore": 39.08
+  },
+  {
+    "country": "Portogallo",
+    "youtubeScore": 28.41,
+    "spotifyScore": 38.89,
+    "youtubeGrowthPercent": 5.4946,
+    "youtubeEngagementPercent": 2.2804,
+    "youtubeViews": 547497,
+    "spotifyPopularity": 55,
+    "components": {
+      "youtubeScoreComponent": 28.41,
+      "spotifyScoreComponent": 38.89,
+      "growthComponent": 49.03,
+      "engagementComponent": 63.29
+    },
+    "televoteSignalScore": 37.63
+  },
+  {
+    "country": "Montenegro",
+    "youtubeScore": 22.18,
+    "spotifyScore": 47.22,
+    "youtubeGrowthPercent": 1.4871,
+    "youtubeEngagementPercent": 2.4738,
+    "youtubeViews": 541720,
+    "spotifyPopularity": 58,
+    "components": {
+      "youtubeScoreComponent": 22.18,
+      "spotifyScoreComponent": 47.22,
+      "growthComponent": 9.49,
+      "engagementComponent": 76.05
+    },
+    "televoteSignalScore": 35.06
+  },
+  {
+    "country": "Rep Ceca",
+    "youtubeScore": 22.86,
+    "spotifyScore": 47.22,
+    "youtubeGrowthPercent": 1.5946,
+    "youtubeEngagementPercent": 2.2703,
+    "youtubeViews": 684792,
+    "spotifyPopularity": 58,
+    "components": {
+      "youtubeScoreComponent": 22.86,
+      "spotifyScoreComponent": 47.22,
+      "growthComponent": 10.55,
+      "engagementComponent": 62.62
+    },
+    "televoteSignalScore": 34.13
+  },
+  {
+    "country": "Ucraina",
+    "youtubeScore": 32.86,
+    "spotifyScore": 19.44,
+    "youtubeGrowthPercent": 2.5545,
+    "youtubeEngagementPercent": 2.8304,
+    "youtubeViews": 525477,
+    "spotifyPopularity": 48,
+    "components": {
+      "youtubeScoreComponent": 32.86,
+      "spotifyScoreComponent": 19.44,
+      "growthComponent": 20.02,
+      "engagementComponent": 99.6
+    },
+    "televoteSignalScore": 33.55
+  },
+  {
+    "country": "Gran Bretagna",
+    "youtubeScore": 22.8,
+    "spotifyScore": 50,
+    "youtubeGrowthPercent": 0.8644,
+    "youtubeEngagementPercent": 1.959,
+    "youtubeViews": 1390635,
+    "spotifyPopularity": 59,
+    "components": {
+      "youtubeScoreComponent": 22.8,
+      "spotifyScoreComponent": 50,
+      "growthComponent": 3.35,
+      "engagementComponent": 42.07
+    },
+    "televoteSignalScore": 32.3
+  },
+  {
+    "country": "Armenia",
+    "youtubeScore": 25.51,
+    "spotifyScore": 41.67,
+    "youtubeGrowthPercent": 1.1953,
+    "youtubeEngagementPercent": 2.1486,
+    "youtubeViews": 1139995,
+    "spotifyPopularity": 56,
+    "components": {
+      "youtubeScoreComponent": 25.51,
+      "spotifyScoreComponent": 41.67,
+      "growthComponent": 6.61,
+      "engagementComponent": 54.59
+    },
+    "televoteSignalScore": 32.18
+  },
+  {
+    "country": "Polonia",
+    "youtubeScore": 22.42,
+    "spotifyScore": 47.22,
+    "youtubeGrowthPercent": 1.0279,
+    "youtubeEngagementPercent": 2.0721,
+    "youtubeViews": 1118742,
+    "spotifyPopularity": 58,
+    "components": {
+      "youtubeScoreComponent": 22.42,
+      "spotifyScoreComponent": 47.22,
+      "growthComponent": 4.96,
+      "engagementComponent": 49.53
+    },
+    "televoteSignalScore": 32.07
+  },
+  {
+    "country": "Georgia",
+    "youtubeScore": 24.84,
+    "spotifyScore": 50,
+    "youtubeGrowthPercent": 0.9261,
+    "youtubeEngagementPercent": 1.7641,
+    "youtubeViews": 1671896,
+    "spotifyPopularity": 59,
+    "components": {
+      "youtubeScoreComponent": 24.84,
+      "spotifyScoreComponent": 50,
+      "growthComponent": 3.96,
+      "engagementComponent": 29.2
+    },
+    "televoteSignalScore": 31.99
+  },
+  {
+    "country": "Germania",
+    "youtubeScore": 11.37,
+    "spotifyScore": 66.67,
+    "youtubeGrowthPercent": 1.9899,
+    "youtubeEngagementPercent": 1.5091,
+    "youtubeViews": 491224,
+    "spotifyPopularity": 65,
+    "components": {
+      "youtubeScoreComponent": 11.37,
+      "spotifyScoreComponent": 66.67,
+      "growthComponent": 14.45,
+      "engagementComponent": 12.37
+    },
+    "televoteSignalScore": 31.13
+  },
+  {
+    "country": "Norvegia",
+    "youtubeScore": 13.76,
+    "spotifyScore": 58.33,
+    "youtubeGrowthPercent": 1.0414,
+    "youtubeEngagementPercent": 1.5389,
+    "youtubeViews": 997842,
+    "spotifyPopularity": 62,
+    "components": {
+      "youtubeScoreComponent": 13.76,
+      "spotifyScoreComponent": 58.33,
+      "growthComponent": 5.09,
+      "engagementComponent": 14.33
+    },
+    "televoteSignalScore": 28.55
+  },
+  {
+    "country": "Belgio",
+    "youtubeScore": 16.25,
+    "spotifyScore": 52.78,
+    "youtubeGrowthPercent": 0.9935,
+    "youtubeEngagementPercent": 1.5572,
+    "youtubeViews": 1188196,
+    "spotifyPopularity": 60,
+    "components": {
+      "youtubeScoreComponent": 16.25,
+      "spotifyScoreComponent": 52.78,
+      "growthComponent": 4.62,
+      "engagementComponent": 15.54
+    },
+    "televoteSignalScore": 27.8
+  },
+  {
+    "country": "Lussemburgo",
+    "youtubeScore": 11.96,
+    "spotifyScore": 50,
+    "youtubeGrowthPercent": 0.79,
+    "youtubeEngagementPercent": 1.6802,
+    "youtubeViews": 896995,
+    "spotifyPopularity": 59,
+    "components": {
+      "youtubeScoreComponent": 11.96,
+      "spotifyScoreComponent": 50,
+      "growthComponent": 2.61,
+      "engagementComponent": 23.66
+    },
+    "televoteSignalScore": 25.51
+  },
+  {
+    "country": "Lituania",
+    "youtubeScore": 12.04,
+    "spotifyScore": 41.67,
+    "youtubeGrowthPercent": 0.525,
+    "youtubeEngagementPercent": 2.0641,
+    "youtubeViews": 646285,
+    "spotifyPopularity": 56,
+    "components": {
+      "youtubeScoreComponent": 12.04,
+      "spotifyScoreComponent": 41.67,
+      "growthComponent": 0,
+      "engagementComponent": 49.01
+    },
+    "televoteSignalScore": 24.9
+  },
+  {
+    "country": "Estonia",
+    "youtubeScore": 11.79,
+    "spotifyScore": 38.89,
+    "youtubeGrowthPercent": 2.1013,
+    "youtubeEngagementPercent": 1.809,
+    "youtubeViews": 305535,
+    "spotifyPopularity": 55,
+    "components": {
+      "youtubeScoreComponent": 11.79,
+      "spotifyScoreComponent": 38.89,
+      "growthComponent": 15.55,
+      "engagementComponent": 32.16
+    },
+    "televoteSignalScore": 23.69
+  },
+  {
+    "country": "Azerbaijan",
+    "youtubeScore": 15.02,
+    "spotifyScore": 30.56,
+    "youtubeGrowthPercent": 1.3285,
+    "youtubeEngagementPercent": 2.0951,
+    "youtubeViews": 469371,
+    "spotifyPopularity": 52,
+    "components": {
+      "youtubeScoreComponent": 15.02,
+      "spotifyScoreComponent": 30.56,
+      "growthComponent": 7.93,
+      "engagementComponent": 51.05
+    },
+    "televoteSignalScore": 23.35
+  },
+  {
+    "country": "Lettonia",
+    "youtubeScore": 12.33,
+    "spotifyScore": 38.89,
+    "youtubeGrowthPercent": 0.8485,
+    "youtubeEngagementPercent": 1.8348,
+    "youtubeViews": 729252,
+    "spotifyPopularity": 55,
+    "components": {
+      "youtubeScoreComponent": 12.33,
+      "spotifyScoreComponent": 38.89,
+      "growthComponent": 3.19,
+      "engagementComponent": 33.87
+    },
+    "televoteSignalScore": 22.87
+  },
+  {
+    "country": "San Marino",
+    "youtubeScore": 7.41,
+    "spotifyScore": 38.89,
+    "youtubeGrowthPercent": 1.9847,
+    "youtubeEngagementPercent": 1.4975,
+    "youtubeViews": 315917,
+    "spotifyPopularity": 55,
+    "components": {
+      "youtubeScoreComponent": 7.41,
+      "spotifyScoreComponent": 38.89,
+      "growthComponent": 14.4,
+      "engagementComponent": 11.6
+    },
+    "televoteSignalScore": 19.55
+  },
+  {
+    "country": "Svizzera",
+    "youtubeScore": 18.56,
+    "spotifyScore": 0,
+    "youtubeGrowthPercent": 1.1668,
+    "youtubeEngagementPercent": 1.887,
+    "youtubeViews": 933530,
+    "spotifyPopularity": 41,
+    "components": {
+      "youtubeScoreComponent": 18.56,
+      "spotifyScoreComponent": 0,
+      "growthComponent": 6.33,
+      "engagementComponent": 37.31
+    },
+    "televoteSignalScore": 12.72
+  }
+]

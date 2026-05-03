@@ -1,0 +1,1032 @@
+[
+  {
+    "modelRank": 1,
+    "country": "Francia",
+    "artist": "Monroe",
+    "song": "Regarde !",
+    "televoteSignalScore": 43.69,
+    "jurySignalScore": 88.09,
+    "compositeScore": 65.89,
+    "adjustedCompositeScore": 65.89,
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 1,
+    "profile": "jury_heavy",
+    "signalGap": 44.4,
+    "sheetRank": 3,
+    "sheetScore": 71.9,
+    "historyScore": 67,
+    "historyBand": "storico_buono",
+    "historyReasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 5 recente",
+      "due top 10 recenti",
+      "media piazzamento buona"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Molto più forte lato giuria che lato pubblico/streaming/social",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 2,
+    "country": "Finlandia",
+    "artist": "Linda Lampenius & pp",
+    "song": "Liekinheitin",
+    "televoteSignalScore": 59.77,
+    "jurySignalScore": 68.33,
+    "compositeScore": 64.05,
+    "adjustedCompositeScore": 64.05,
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 1,
+    "profile": "balanced",
+    "signalGap": 8.56,
+    "sheetRank": 1,
+    "sheetScore": 92.6,
+    "historyScore": 75,
+    "historyBand": "storico_forte",
+    "historyReasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 3 recente",
+      "almeno una top 5 recente",
+      "una top 10 recente",
+      "media piazzamento buona"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 3,
+    "country": "Australia",
+    "artist": "Delta Goodrem",
+    "song": "Eclipse",
+    "televoteSignalScore": 40.48,
+    "jurySignalScore": 84.6,
+    "compositeScore": 62.54,
+    "adjustedCompositeScore": 62.54,
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 1,
+    "profile": "jury_heavy",
+    "signalGap": 44.12,
+    "sheetRank": 4,
+    "sheetScore": 71.53333333333333,
+    "historyScore": 39,
+    "historyBand": "storico_medio",
+    "historyReasons": [
+      "presente in 1 delle ultime 3 finali",
+      "una top 10 recente",
+      "media piazzamento buona"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Molto più forte lato giuria che lato pubblico/streaming/social",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 4,
+    "country": "Italia",
+    "artist": "Sal Da Vinci",
+    "song": "Per Sempre si",
+    "televoteSignalScore": 68.82,
+    "jurySignalScore": 44.84,
+    "compositeScore": 56.83,
+    "adjustedCompositeScore": 56.83,
+    "dataConfidenceScore": 100,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 1,
+    "profile": "balanced",
+    "signalGap": 23.98,
+    "sheetRank": 2,
+    "sheetScore": 73.4,
+    "historyScore": 86,
+    "historyBand": "storico_forte",
+    "historyReasons": [
+      "presente in tutte le ultime 3 finali",
+      "top 5 ricorrente",
+      "sempre top 10 nel triennio",
+      "media piazzamento molto alta"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 5,
+    "country": "Grecia",
+    "artist": "Akylas",
+    "song": "Ferto",
+    "televoteSignalScore": 65.05,
+    "jurySignalScore": 36.33,
+    "compositeScore": 50.69,
+    "adjustedCompositeScore": 50.69,
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 1,
+    "profile": "televote_heavy",
+    "signalGap": 28.72,
+    "sheetRank": 7,
+    "sheetScore": 48.266666666666666,
+    "historyScore": 45,
+    "historyBand": "storico_medio",
+    "historyReasons": [
+      "presente in 2 delle ultime 3 finali",
+      "una top 10 recente",
+      "media piazzamento buona"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Molto più forte lato pubblico/streaming/social che lato giuria",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 6,
+    "country": "Svezia",
+    "artist": "FELICIA",
+    "song": "My system",
+    "televoteSignalScore": 53.35,
+    "jurySignalScore": 39.73,
+    "compositeScore": 46.54,
+    "adjustedCompositeScore": 46.54,
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 1,
+    "profile": "balanced",
+    "signalGap": 13.62,
+    "sheetRank": 5,
+    "sheetScore": 62.2,
+    "historyScore": 100,
+    "historyBand": "storico_forte",
+    "historyReasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 3 recente",
+      "top 5 ricorrente",
+      "sempre top 10 nel triennio",
+      "media piazzamento molto alta"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 7,
+    "country": "Danimarca",
+    "artist": "Søren Torpegaard Lund",
+    "song": "Før vi går hjem",
+    "televoteSignalScore": 49.47,
+    "jurySignalScore": 41.53,
+    "compositeScore": 45.5,
+    "adjustedCompositeScore": 45.5,
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 1,
+    "profile": "balanced",
+    "signalGap": 7.94,
+    "sheetRank": 6,
+    "sheetScore": 59.126666666666665,
+    "historyScore": 26,
+    "historyBand": "storico_debole",
+    "historyReasons": [
+      "presente in 1 delle ultime 3 finali"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 8,
+    "country": "Romania",
+    "artist": "Alexandra Căpitănescu",
+    "song": "Choke Me",
+    "televoteSignalScore": 60.14,
+    "jurySignalScore": 30.08,
+    "compositeScore": 45.11,
+    "adjustedCompositeScore": 45.11,
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 1,
+    "profile": "televote_heavy",
+    "signalGap": 30.06,
+    "sheetRank": 9,
+    "sheetScore": 24.560000000000002,
+    "historyScore": 20,
+    "historyBand": "storico_debole",
+    "historyReasons": [
+      "nessun dato storico recente nel dataset"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Molto più forte lato pubblico/streaming/social che lato giuria",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 9,
+    "country": "Cipro",
+    "artist": "Antigoni",
+    "song": "Jalla",
+    "televoteSignalScore": 55.62,
+    "jurySignalScore": 28.71,
+    "compositeScore": 42.17,
+    "adjustedCompositeScore": 42.17,
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 1,
+    "profile": "televote_heavy",
+    "signalGap": 26.91,
+    "sheetRank": 11,
+    "sheetScore": 22.366666666666667,
+    "historyScore": 32,
+    "historyBand": "storico_debole",
+    "historyReasons": [
+      "presente in 2 delle ultime 3 finali"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Molto più forte lato pubblico/streaming/social che lato giuria",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 10,
+    "country": "Israele",
+    "artist": "Noam Bettan",
+    "song": "Michelle",
+    "televoteSignalScore": 59.17,
+    "jurySignalScore": 19.4,
+    "compositeScore": 39.28,
+    "adjustedCompositeScore": 39.28,
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 1,
+    "profile": "televote_heavy",
+    "signalGap": 39.77,
+    "sheetRank": 10,
+    "sheetScore": 22.5,
+    "historyScore": 100,
+    "historyBand": "storico_forte",
+    "historyReasons": [
+      "presente in tutte le ultime 3 finali",
+      "top 3 ricorrente",
+      "top 5 ricorrente",
+      "sempre top 10 nel triennio",
+      "media piazzamento molto alta"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Molto più forte lato pubblico/streaming/social che lato giuria",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 11,
+    "country": "Bulgaria",
+    "artist": "Dara",
+    "song": "Bangaranga",
+    "televoteSignalScore": 59.28,
+    "jurySignalScore": 17.31,
+    "compositeScore": 38.3,
+    "adjustedCompositeScore": 38.3,
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 1,
+    "profile": "televote_heavy",
+    "signalGap": 41.97,
+    "sheetRank": 14,
+    "sheetScore": 14.566666666666666,
+    "historyScore": 20,
+    "historyBand": "storico_debole",
+    "historyReasons": [
+      "nessun dato storico recente nel dataset"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Molto più forte lato pubblico/streaming/social che lato giuria",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 12,
+    "country": "Serbia",
+    "artist": "Lavina",
+    "song": "Kraj mene",
+    "televoteSignalScore": 49.4,
+    "jurySignalScore": 18.26,
+    "compositeScore": 33.83,
+    "adjustedCompositeScore": 33.83,
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 1,
+    "profile": "televote_heavy",
+    "signalGap": 31.14,
+    "sheetRank": 12,
+    "sheetScore": 20,
+    "historyScore": 32,
+    "historyBand": "storico_debole",
+    "historyReasons": [
+      "presente in 2 delle ultime 3 finali"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Molto più forte lato pubblico/streaming/social che lato giuria",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 13,
+    "country": "Rep Ceca",
+    "artist": "Daniel Zizica",
+    "song": "Cross Roads",
+    "televoteSignalScore": 34.13,
+    "jurySignalScore": 31.82,
+    "compositeScore": 32.98,
+    "adjustedCompositeScore": 31.66,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 2.31,
+    "sheetRank": 8,
+    "sheetScore": 34.86666666666667,
+    "historyScore": 39,
+    "historyBand": "storico_medio",
+    "historyReasons": [
+      "presente in 1 delle ultime 3 finali",
+      "una top 10 recente",
+      "media piazzamento buona"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 14,
+    "country": "Austria",
+    "artist": "Cosmó",
+    "song": "Tanzschein",
+    "televoteSignalScore": 41.61,
+    "jurySignalScore": 21.57,
+    "compositeScore": 31.59,
+    "adjustedCompositeScore": 31.59,
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 1,
+    "profile": "balanced",
+    "signalGap": 20.04,
+    "sheetRank": null,
+    "sheetScore": 4.220000000000001,
+    "historyScore": 68,
+    "historyBand": "storico_buono",
+    "historyReasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 3 recente",
+      "almeno una top 5 recente",
+      "una top 10 recente"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 15,
+    "country": "Malta",
+    "artist": "AIDAN",
+    "song": "Bella",
+    "televoteSignalScore": 40.34,
+    "jurySignalScore": 19.91,
+    "compositeScore": 30.13,
+    "adjustedCompositeScore": 30.13,
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 1,
+    "profile": "balanced",
+    "signalGap": 20.43,
+    "sheetRank": 13,
+    "sheetScore": 15.4,
+    "historyScore": 26,
+    "historyBand": "storico_debole",
+    "historyReasons": [
+      "presente in 1 delle ultime 3 finali"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 16,
+    "country": "Portogallo",
+    "artist": "Bandidos do Cante",
+    "song": "Rosa",
+    "televoteSignalScore": 37.63,
+    "jurySignalScore": 21.15,
+    "compositeScore": 29.39,
+    "adjustedCompositeScore": 29.39,
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 1,
+    "profile": "balanced",
+    "signalGap": 16.48,
+    "sheetRank": null,
+    "sheetScore": 2.6,
+    "historyScore": 44,
+    "historyBand": "storico_medio",
+    "historyReasons": [
+      "presente in tutte le ultime 3 finali",
+      "una top 10 recente"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 17,
+    "country": "Moldova",
+    "artist": "Satoshi",
+    "song": "Viva, Moldova!",
+    "televoteSignalScore": 43.67,
+    "jurySignalScore": 14.21,
+    "compositeScore": 28.94,
+    "adjustedCompositeScore": 27.78,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "televote_heavy",
+    "signalGap": 29.46,
+    "sheetRank": null,
+    "sheetScore": 4.633333333333333,
+    "historyScore": 26,
+    "historyBand": "storico_debole",
+    "historyReasons": [
+      "presente in 1 delle ultime 3 finali"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Molto più forte lato pubblico/streaming/social che lato giuria",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 18,
+    "country": "Albania",
+    "artist": "Alis",
+    "song": "Nân",
+    "televoteSignalScore": 41.94,
+    "jurySignalScore": 14.97,
+    "compositeScore": 28.46,
+    "adjustedCompositeScore": 27.32,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "televote_heavy",
+    "signalGap": 26.97,
+    "sheetRank": null,
+    "sheetScore": 7.5,
+    "historyScore": 38,
+    "historyBand": "storico_medio",
+    "historyReasons": [
+      "presente in 2 delle ultime 3 finali",
+      "una top 10 recente"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Molto più forte lato pubblico/streaming/social che lato giuria",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 19,
+    "country": "Polonia",
+    "artist": "Alicja",
+    "song": "Pray",
+    "televoteSignalScore": 32.07,
+    "jurySignalScore": 23.65,
+    "compositeScore": 27.86,
+    "adjustedCompositeScore": 26.75,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 8.42,
+    "sheetRank": null,
+    "sheetScore": 5,
+    "historyScore": 32,
+    "historyBand": "storico_debole",
+    "historyReasons": [
+      "presente in 2 delle ultime 3 finali"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 20,
+    "country": "Germania",
+    "artist": "Sarah Engels",
+    "song": "Fire",
+    "televoteSignalScore": 31.13,
+    "jurySignalScore": 23.38,
+    "compositeScore": 27.26,
+    "adjustedCompositeScore": 26.16,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 7.75,
+    "sheetRank": null,
+    "sheetScore": 4,
+    "historyScore": 38,
+    "historyBand": "storico_medio",
+    "historyReasons": [
+      "presente in tutte le ultime 3 finali"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 21,
+    "country": "Croazia",
+    "artist": "Lelek",
+    "song": "Andromeda",
+    "televoteSignalScore": 39.08,
+    "jurySignalScore": 15.14,
+    "compositeScore": 27.11,
+    "adjustedCompositeScore": 26.03,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 23.94,
+    "sheetRank": null,
+    "sheetScore": 3.333333333333333,
+    "historyScore": 69,
+    "historyBand": "storico_buono",
+    "historyReasons": [
+      "presente in 2 delle ultime 3 finali",
+      "almeno una top 3 recente",
+      "almeno una top 5 recente",
+      "una top 10 recente",
+      "media piazzamento buona"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 22,
+    "country": "Belgio",
+    "artist": "Essyla",
+    "song": "Dancing on the Ice",
+    "televoteSignalScore": 27.8,
+    "jurySignalScore": 23.02,
+    "compositeScore": 25.41,
+    "adjustedCompositeScore": 24.39,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 4.78,
+    "sheetRank": null,
+    "sheetScore": 2.6,
+    "historyScore": 39,
+    "historyBand": "storico_medio",
+    "historyReasons": [
+      "presente in 1 delle ultime 3 finali",
+      "una top 10 recente",
+      "media piazzamento buona"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 23,
+    "country": "Norvegia",
+    "artist": "Jonas Lovv",
+    "song": "ya ya ya",
+    "televoteSignalScore": 28.55,
+    "jurySignalScore": 21.28,
+    "compositeScore": 24.92,
+    "adjustedCompositeScore": 23.92,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 7.27,
+    "sheetRank": null,
+    "sheetScore": 3.1,
+    "historyScore": 54,
+    "historyBand": "storico_medio",
+    "historyReasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 5 recente",
+      "una top 10 recente"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 24,
+    "country": "Montenegro",
+    "artist": "Tamara Živković",
+    "song": "Nova Zora",
+    "televoteSignalScore": 35.06,
+    "jurySignalScore": 13.44,
+    "compositeScore": 24.25,
+    "adjustedCompositeScore": 23.28,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 21.62,
+    "sheetRank": null,
+    "sheetScore": 1.7,
+    "historyScore": 20,
+    "historyBand": "storico_debole",
+    "historyReasons": [
+      "nessun dato storico recente nel dataset"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 25,
+    "country": "Gran Bretagna",
+    "artist": "Look Mum No Computer",
+    "song": "Eins Zwei Drei",
+    "televoteSignalScore": 32.3,
+    "jurySignalScore": 14.97,
+    "compositeScore": 23.64,
+    "adjustedCompositeScore": 22.69,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 17.33,
+    "sheetRank": null,
+    "sheetScore": 5.7,
+    "historyScore": 38,
+    "historyBand": "storico_medio",
+    "historyReasons": [
+      "presente in tutte le ultime 3 finali"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 26,
+    "country": "Lettonia",
+    "artist": "Atvara",
+    "song": "Ēnā",
+    "televoteSignalScore": 22.87,
+    "jurySignalScore": 24.15,
+    "compositeScore": 23.51,
+    "adjustedCompositeScore": 22.57,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 1.28,
+    "sheetRank": null,
+    "sheetScore": 2.0999999999999996,
+    "historyScore": 32,
+    "historyBand": "storico_debole",
+    "historyReasons": [
+      "presente in 2 delle ultime 3 finali"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 27,
+    "country": "Georgia",
+    "artist": "Bzikebi",
+    "song": "On Replay",
+    "televoteSignalScore": 31.99,
+    "jurySignalScore": 13.94,
+    "compositeScore": 22.97,
+    "adjustedCompositeScore": 22.05,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 18.05,
+    "sheetRank": null,
+    "sheetScore": 3.6,
+    "historyScore": 26,
+    "historyBand": "storico_debole",
+    "historyReasons": [
+      "presente in 1 delle ultime 3 finali"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 28,
+    "country": "Armenia",
+    "artist": "Simón",
+    "song": "Paloma rumba",
+    "televoteSignalScore": 32.18,
+    "jurySignalScore": 13.73,
+    "compositeScore": 22.96,
+    "adjustedCompositeScore": 22.04,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 18.45,
+    "sheetRank": null,
+    "sheetScore": 2.8,
+    "historyScore": 44,
+    "historyBand": "storico_medio",
+    "historyReasons": [
+      "presente in tutte le ultime 3 finali",
+      "una top 10 recente"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 29,
+    "country": "Ucraina",
+    "artist": "Leléka",
+    "song": "Ridnym",
+    "televoteSignalScore": 33.55,
+    "jurySignalScore": 12.26,
+    "compositeScore": 22.9,
+    "adjustedCompositeScore": 21.99,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 21.29,
+    "sheetRank": null,
+    "sheetScore": 6.600000000000001,
+    "historyScore": 92,
+    "historyBand": "storico_forte",
+    "historyReasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 3 recente",
+      "almeno una top 5 recente",
+      "sempre top 10 nel triennio",
+      "media piazzamento molto alta"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 30,
+    "country": "Estonia",
+    "artist": "Vanilla Ninja",
+    "song": "Too Epic to Be True",
+    "televoteSignalScore": 23.69,
+    "jurySignalScore": 21.15,
+    "compositeScore": 22.42,
+    "adjustedCompositeScore": 21.52,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 2.54,
+    "sheetRank": null,
+    "sheetScore": 2.5999999999999996,
+    "historyScore": 81,
+    "historyBand": "storico_forte",
+    "historyReasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 3 recente",
+      "almeno una top 5 recente",
+      "due top 10 recenti",
+      "media piazzamento buona"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 31,
+    "country": "Lituania",
+    "artist": "Lion Ceccan",
+    "song": "Solo Quieromas",
+    "televoteSignalScore": 24.9,
+    "jurySignalScore": 13.49,
+    "compositeScore": 19.2,
+    "adjustedCompositeScore": 18.43,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 11.41,
+    "sheetRank": null,
+    "sheetScore": 1.1,
+    "historyScore": 38,
+    "historyBand": "storico_medio",
+    "historyReasons": [
+      "presente in tutte le ultime 3 finali"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 32,
+    "country": "Azerbaijan",
+    "artist": "Jiva",
+    "song": "Just Go",
+    "televoteSignalScore": 23.35,
+    "jurySignalScore": 13.57,
+    "compositeScore": 18.46,
+    "adjustedCompositeScore": 17.72,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 9.78,
+    "sheetRank": null,
+    "sheetScore": 2.2,
+    "historyScore": 20,
+    "historyBand": "storico_debole",
+    "historyReasons": [
+      "nessun dato storico recente nel dataset"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 33,
+    "country": "Lussemburgo",
+    "artist": "Eva Marija",
+    "song": "Mother Nature",
+    "televoteSignalScore": 25.51,
+    "jurySignalScore": 10.48,
+    "compositeScore": 18,
+    "adjustedCompositeScore": 17.28,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 15.03,
+    "sheetRank": null,
+    "sheetScore": 2.833333333333333,
+    "historyScore": 32,
+    "historyBand": "storico_debole",
+    "historyReasons": [
+      "presente in 2 delle ultime 3 finali"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 34,
+    "country": "San Marino",
+    "artist": "Senhit feat. Boy George",
+    "song": "Superstar",
+    "televoteSignalScore": 19.55,
+    "jurySignalScore": 13.15,
+    "compositeScore": 16.35,
+    "adjustedCompositeScore": 15.7,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 6.4,
+    "sheetRank": null,
+    "sheetScore": 0.6000000000000001,
+    "historyScore": 26,
+    "historyBand": "storico_debole",
+    "historyReasons": [
+      "presente in 1 delle ultime 3 finali"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  },
+  {
+    "modelRank": 35,
+    "country": "Svizzera",
+    "artist": "Veronica Fusaro",
+    "song": "Alice",
+    "televoteSignalScore": 12.72,
+    "jurySignalScore": 14.7,
+    "compositeScore": 13.71,
+    "adjustedCompositeScore": 13.16,
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "confidenceMultiplier": 0.96,
+    "profile": "balanced",
+    "signalGap": 1.98,
+    "sheetRank": null,
+    "sheetScore": 4.666666666666667,
+    "historyScore": 81,
+    "historyBand": "storico_forte",
+    "historyReasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 3 recente",
+      "almeno una top 5 recente",
+      "due top 10 recenti",
+      "media piazzamento buona"
+    ],
+    "warnings": [],
+    "notes": {
+      "meaning": "Composite Score grezzo = 50% Televote Signal + 50% Jury Signal. Adjusted Composite Score = Composite Score corretto con Data Confidence.",
+      "profile": "Segnali pubblico e giuria relativamente equilibrati",
+      "confidence": "La Data Confidence non misura quanto è forte una canzone, ma quanto sono maturi/affidabili i dati usati per stimarla."
+    }
+  }
+]

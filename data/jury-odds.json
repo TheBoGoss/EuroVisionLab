@@ -1,0 +1,282 @@
+[
+  {
+    "country": "Italia",
+    "artist": "Sal Da Vinci",
+    "song": "Per Sempre si",
+    "juryWinnerOdds": 100,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Finlandia",
+    "artist": "Linda Lampenius & pp",
+    "song": "Liekinheitin",
+    "juryWinnerOdds": 6,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Grecia",
+    "artist": "Akylas",
+    "song": "Ferto",
+    "juryWinnerOdds": 100,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Svezia",
+    "artist": "FELICIA",
+    "song": "My system",
+    "juryWinnerOdds": 50,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Francia",
+    "artist": "Monroe",
+    "song": "Regarde !",
+    "juryWinnerOdds": 3.25,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Danimarca",
+    "artist": "Søren Torpegaard Lund",
+    "song": "Før vi går hjem",
+    "juryWinnerOdds": 12,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Australia",
+    "artist": "Delta Goodrem",
+    "song": "Eclipse",
+    "juryWinnerOdds": 3,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Cipro",
+    "artist": "Antigoni",
+    "song": "Jalla",
+    "juryWinnerOdds": 200,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Israele",
+    "artist": "Noam Bettan",
+    "song": "Michelle",
+    "juryWinnerOdds": 200,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Serbia",
+    "artist": "Lavina",
+    "song": "Kraj mene",
+    "juryWinnerOdds": 500,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Romania",
+    "artist": "Alexandra Căpitănescu",
+    "song": "Choke Me",
+    "juryWinnerOdds": 100,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Bulgaria",
+    "artist": "Dara",
+    "song": "Bangaranga",
+    "juryWinnerOdds": 200,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Ucraina",
+    "artist": "Leléka",
+    "song": "Ridnym",
+    "juryWinnerOdds": 100,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Albania",
+    "artist": "Alis",
+    "song": "Nân",
+    "juryWinnerOdds": 500,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Rep Ceca",
+    "artist": "Daniel Zizica",
+    "song": "Cross Roads",
+    "juryWinnerOdds": 16,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Svizzera",
+    "artist": "Veronica Fusaro",
+    "song": "Alice",
+    "juryWinnerOdds": 200,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Gran Bretagna",
+    "artist": "Look Mum No Computer",
+    "song": "Eins Zwei Drei",
+    "juryWinnerOdds": 200,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Malta",
+    "artist": "AIDAN",
+    "song": "Bella",
+    "juryWinnerOdds": 50,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Polonia",
+    "artist": "Alicja",
+    "song": "Pray",
+    "juryWinnerOdds": 500,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Moldova",
+    "artist": "Satoshi",
+    "song": "Viva, Moldova!",
+    "juryWinnerOdds": 500,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Germania",
+    "artist": "Sarah Engels",
+    "song": "Fire",
+    "juryWinnerOdds": 500,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Belgio",
+    "artist": "Essyla",
+    "song": "Dancing on the Ice",
+    "juryWinnerOdds": 500,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Lettonia",
+    "artist": "Atvara",
+    "song": "Ēnā",
+    "juryWinnerOdds": 100,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Armenia",
+    "artist": "Simón",
+    "song": "Paloma rumba",
+    "juryWinnerOdds": 500,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Austria",
+    "artist": "Cosmó",
+    "song": "Tanzschein",
+    "juryWinnerOdds": 500,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Estonia",
+    "artist": "Vanilla Ninja",
+    "song": "Too Epic to Be True",
+    "juryWinnerOdds": 500,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Portogallo",
+    "artist": "Bandidos do Cante",
+    "song": "Rosa",
+    "juryWinnerOdds": 500,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Norvegia",
+    "artist": "Jonas Lovv",
+    "song": "ya ya ya",
+    "juryWinnerOdds": 500,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Azerbaijan",
+    "artist": "Jiva",
+    "song": "Just Go",
+    "juryWinnerOdds": 500,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Croazia",
+    "artist": "Lelek",
+    "song": "Andromeda",
+    "juryWinnerOdds": 100,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Georgia",
+    "artist": "Bzikebi",
+    "song": "On Replay",
+    "juryWinnerOdds": 500,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Lituania",
+    "artist": "Lion Ceccan",
+    "song": "Solo Quieromas",
+    "juryWinnerOdds": 300,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Lussemburgo",
+    "artist": "Eva Marija",
+    "song": "Mother Nature",
+    "juryWinnerOdds": 200,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "Montenegro",
+    "artist": "Tamara Živković",
+    "song": "Nova Zora",
+    "juryWinnerOdds": 500,
+    "source": "Sisal",
+    "verified": true
+  },
+  {
+    "country": "San Marino",
+    "artist": "Senhit feat. Boy George",
+    "song": "Superstar",
+    "juryWinnerOdds": 500,
+    "source": "Sisal",
+    "verified": true
+  }
+]

@@ -1,0 +1,1485 @@
+[
+  {
+    "surpriseRank": 1,
+    "country": "Bulgaria",
+    "artist": "Dara",
+    "song": "Bangaranga",
+    "modelRank": 11,
+    "adjustedCompositeScore": 38.3,
+    "rawCompositeScore": 38.3,
+    "surpriseScore": 45.68,
+    "surpriseBand": "interessante",
+    "profile": "televote_heavy",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 22,
+      "hiddenTelevoteSignal": 20.98,
+      "hiddenRawSignal": 0,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 50.72,
+      "spotifyScore": 63.89,
+      "valueEdgeScore": 17.45,
+      "confidencePenalty": 0,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 59.28,
+      "jurySignalScore": 17.31,
+      "youtubeScore": 50.72,
+      "spotifyScore": 63.89,
+      "bestValueMarket": {
+        "market": "Top 5",
+        "odds": 16,
+        "modelProbabilityPercent": 9.74,
+        "impliedProbabilityPercent": 6.25,
+        "edgePercent": 3.49,
+        "valueLabel": "value leggera",
+        "riskFlag": "edge leggero"
+      }
+    },
+    "reasons": [
+      "zona ideale da sorpresa",
+      "televoto nascosto sopra il composite",
+      "Spotify buono",
+      "edge positivo su Top 5"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 2,
+    "country": "Serbia",
+    "artist": "Lavina",
+    "song": "Kraj mene",
+    "modelRank": 12,
+    "adjustedCompositeScore": 33.83,
+    "rawCompositeScore": 33.83,
+    "surpriseScore": 38.5,
+    "surpriseBand": "interessante",
+    "profile": "televote_heavy",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 22,
+      "hiddenTelevoteSignal": 15.57,
+      "hiddenRawSignal": 0,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 45.26,
+      "spotifyScore": 44.44,
+      "valueEdgeScore": 5.6,
+      "confidencePenalty": 0,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 49.4,
+      "jurySignalScore": 18.26,
+      "youtubeScore": 45.26,
+      "spotifyScore": 44.44,
+      "bestValueMarket": {
+        "market": "Top 5",
+        "odds": 16,
+        "modelProbabilityPercent": 7.37,
+        "impliedProbabilityPercent": 6.25,
+        "edgePercent": 1.12,
+        "valueLabel": "neutra",
+        "riskFlag": "nessun segnale forte"
+      }
+    },
+    "reasons": [
+      "zona ideale da sorpresa",
+      "televoto nascosto sopra il composite"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 3,
+    "country": "Austria",
+    "artist": "Cosmó",
+    "song": "Tanzschein",
+    "modelRank": 14,
+    "adjustedCompositeScore": 31.59,
+    "rawCompositeScore": 31.59,
+    "surpriseScore": 37.59,
+    "surpriseBand": "da_monitorare",
+    "profile": "balanced",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 22,
+      "hiddenTelevoteSignal": 10.02,
+      "hiddenRawSignal": 0,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 27.72,
+      "spotifyScore": 58.33,
+      "valueEdgeScore": 12.05,
+      "confidencePenalty": 0,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 41.61,
+      "jurySignalScore": 21.57,
+      "youtubeScore": 27.72,
+      "spotifyScore": 58.33,
+      "bestValueMarket": {
+        "market": "Top 5",
+        "odds": 25,
+        "modelProbabilityPercent": 6.41,
+        "impliedProbabilityPercent": 4,
+        "edgePercent": 2.41,
+        "valueLabel": "value leggera",
+        "riskFlag": "edge leggero"
+      }
+    },
+    "reasons": [
+      "zona ideale da sorpresa",
+      "Spotify buono",
+      "edge positivo su Top 5"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 4,
+    "country": "Portogallo",
+    "artist": "Bandidos do Cante",
+    "song": "Rosa",
+    "modelRank": 16,
+    "adjustedCompositeScore": 29.39,
+    "rawCompositeScore": 29.39,
+    "surpriseScore": 35.77,
+    "surpriseBand": "da_monitorare",
+    "profile": "balanced",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 22,
+      "hiddenTelevoteSignal": 8.24,
+      "hiddenRawSignal": 0,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 28.41,
+      "spotifyScore": 38.89,
+      "valueEdgeScore": 18.7,
+      "confidencePenalty": 0,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 37.63,
+      "jurySignalScore": 21.15,
+      "youtubeScore": 28.41,
+      "spotifyScore": 38.89,
+      "bestValueMarket": {
+        "market": "Top 10",
+        "odds": 16,
+        "modelProbabilityPercent": 9.99,
+        "impliedProbabilityPercent": 6.25,
+        "edgePercent": 3.74,
+        "valueLabel": "value leggera",
+        "riskFlag": "edge leggero"
+      }
+    },
+    "reasons": [
+      "zona ideale da sorpresa",
+      "edge positivo su Top 10"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 5,
+    "country": "Moldova",
+    "artist": "Satoshi",
+    "song": "Viva, Moldova!",
+    "modelRank": 17,
+    "adjustedCompositeScore": 27.78,
+    "rawCompositeScore": 28.94,
+    "surpriseScore": 34.02,
+    "surpriseBand": "da_monitorare",
+    "profile": "televote_heavy",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 22,
+      "hiddenTelevoteSignal": 15.89,
+      "hiddenRawSignal": 1.16,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 34.02,
+      "spotifyScore": 52.78,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 43.67,
+      "jurySignalScore": 14.21,
+      "youtubeScore": 34.02,
+      "spotifyScore": 52.78,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "zona ideale da sorpresa",
+      "televoto nascosto sopra il composite",
+      "Spotify buono"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 6,
+    "country": "Malta",
+    "artist": "AIDAN",
+    "song": "Bella",
+    "modelRank": 15,
+    "adjustedCompositeScore": 30.13,
+    "rawCompositeScore": 30.13,
+    "surpriseScore": 33.92,
+    "surpriseBand": "da_monitorare",
+    "profile": "balanced",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 22,
+      "hiddenTelevoteSignal": 10.21,
+      "hiddenRawSignal": 0,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 28.68,
+      "spotifyScore": 44.44,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 0,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 40.34,
+      "jurySignalScore": 19.91,
+      "youtubeScore": 28.68,
+      "spotifyScore": 44.44,
+      "bestValueMarket": {
+        "market": "Top 3",
+        "odds": 16,
+        "modelProbabilityPercent": 3.69,
+        "impliedProbabilityPercent": 6.25,
+        "edgePercent": -2.56,
+        "valueLabel": "negativa",
+        "riskFlag": "nessun segnale forte"
+      }
+    },
+    "reasons": [
+      "zona ideale da sorpresa"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 7,
+    "country": "Albania",
+    "artist": "Alis",
+    "song": "Nân",
+    "modelRank": 18,
+    "adjustedCompositeScore": 27.32,
+    "rawCompositeScore": 28.46,
+    "surpriseScore": 33.51,
+    "surpriseBand": "da_monitorare",
+    "profile": "televote_heavy",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 22,
+      "hiddenTelevoteSignal": 14.62,
+      "hiddenRawSignal": 1.14,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 34.37,
+      "spotifyScore": 52.78,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 41.94,
+      "jurySignalScore": 14.97,
+      "youtubeScore": 34.37,
+      "spotifyScore": 52.78,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "zona ideale da sorpresa",
+      "televoto nascosto sopra il composite",
+      "Spotify buono"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 8,
+    "country": "Cipro",
+    "artist": "Antigoni",
+    "song": "Jalla",
+    "modelRank": 9,
+    "adjustedCompositeScore": 42.17,
+    "rawCompositeScore": 42.17,
+    "surpriseScore": 30.82,
+    "surpriseBand": "da_monitorare",
+    "profile": "televote_heavy",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 8,
+      "hiddenTelevoteSignal": 13.45,
+      "hiddenRawSignal": 0,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 64.54,
+      "spotifyScore": 69.44,
+      "valueEdgeScore": 20.4,
+      "confidencePenalty": 0,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 55.62,
+      "jurySignalScore": 28.71,
+      "youtubeScore": 64.54,
+      "spotifyScore": 69.44,
+      "bestValueMarket": {
+        "market": "Top 5",
+        "odds": 12,
+        "modelProbabilityPercent": 12.41,
+        "impliedProbabilityPercent": 8.33,
+        "edgePercent": 4.08,
+        "valueLabel": "value leggera",
+        "riskFlag": "edge leggero"
+      }
+    },
+    "reasons": [
+      "televoto nascosto sopra il composite",
+      "Spotify buono",
+      "edge positivo su Top 5"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 9,
+    "country": "Israele",
+    "artist": "Noam Bettan",
+    "song": "Michelle",
+    "modelRank": 10,
+    "adjustedCompositeScore": 39.28,
+    "rawCompositeScore": 39.28,
+    "surpriseScore": 29.62,
+    "surpriseBand": "da_monitorare",
+    "profile": "televote_heavy",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 8,
+      "hiddenTelevoteSignal": 19.89,
+      "hiddenRawSignal": 0,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 57.44,
+      "spotifyScore": 72.22,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 0,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 59.17,
+      "jurySignalScore": 19.4,
+      "youtubeScore": 57.44,
+      "spotifyScore": 72.22,
+      "bestValueMarket": {
+        "market": "Top 3",
+        "odds": 4.5,
+        "modelProbabilityPercent": 6.54,
+        "impliedProbabilityPercent": 22.22,
+        "edgePercent": -15.68,
+        "valueLabel": "negativa",
+        "riskFlag": "nessun segnale forte"
+      }
+    },
+    "reasons": [
+      "televoto nascosto sopra il composite",
+      "Spotify buono"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 10,
+    "country": "Croazia",
+    "artist": "Lelek",
+    "song": "Andromeda",
+    "modelRank": 21,
+    "adjustedCompositeScore": 26.03,
+    "rawCompositeScore": 27.11,
+    "surpriseScore": 28.44,
+    "surpriseBand": "da_monitorare",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 18,
+      "hiddenTelevoteSignal": 13.05,
+      "hiddenRawSignal": 1.08,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 25.22,
+      "spotifyScore": 55.56,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 39.08,
+      "jurySignalScore": 15.14,
+      "youtubeScore": 25.22,
+      "spotifyScore": 55.56,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica",
+      "televoto nascosto sopra il composite",
+      "Spotify buono"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 11,
+    "country": "Rep Ceca",
+    "artist": "Daniel Zizica",
+    "song": "Cross Roads",
+    "modelRank": 13,
+    "adjustedCompositeScore": 31.66,
+    "rawCompositeScore": 32.98,
+    "surpriseScore": 26.86,
+    "surpriseBand": "da_monitorare",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 22,
+      "hiddenTelevoteSignal": 2.47,
+      "hiddenRawSignal": 1.32,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 22.86,
+      "spotifyScore": 47.22,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 34.13,
+      "jurySignalScore": 31.82,
+      "youtubeScore": 22.86,
+      "spotifyScore": 47.22,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "zona ideale da sorpresa"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 12,
+    "country": "Montenegro",
+    "artist": "Tamara Živković",
+    "song": "Nova Zora",
+    "modelRank": 24,
+    "adjustedCompositeScore": 23.28,
+    "rawCompositeScore": 24.25,
+    "surpriseScore": 26.63,
+    "surpriseBand": "da_monitorare",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 18,
+      "hiddenTelevoteSignal": 11.78,
+      "hiddenRawSignal": 0.97,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 22.18,
+      "spotifyScore": 47.22,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 35.06,
+      "jurySignalScore": 13.44,
+      "youtubeScore": 22.18,
+      "spotifyScore": 47.22,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 13,
+    "country": "Gran Bretagna",
+    "artist": "Look Mum No Computer",
+    "song": "Eins Zwei Drei",
+    "modelRank": 25,
+    "adjustedCompositeScore": 22.69,
+    "rawCompositeScore": 23.64,
+    "surpriseScore": 26.1,
+    "surpriseBand": "da_monitorare",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 18,
+      "hiddenTelevoteSignal": 9.61,
+      "hiddenRawSignal": 0.95,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 22.8,
+      "spotifyScore": 50,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 32.3,
+      "jurySignalScore": 14.97,
+      "youtubeScore": 22.8,
+      "spotifyScore": 50,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica",
+      "Spotify buono"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 14,
+    "country": "Romania",
+    "artist": "Alexandra Căpitănescu",
+    "song": "Choke Me",
+    "modelRank": 8,
+    "adjustedCompositeScore": 45.11,
+    "rawCompositeScore": 45.11,
+    "surpriseScore": 25.79,
+    "surpriseBand": "da_monitorare",
+    "profile": "televote_heavy",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 8,
+      "hiddenTelevoteSignal": 15.03,
+      "hiddenRawSignal": 0,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 51.74,
+      "spotifyScore": 61.11,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 0,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 60.14,
+      "jurySignalScore": 30.08,
+      "youtubeScore": 51.74,
+      "spotifyScore": 61.11,
+      "bestValueMarket": {
+        "market": "Top 3",
+        "odds": 7.5,
+        "modelProbabilityPercent": 9.42,
+        "impliedProbabilityPercent": 13.33,
+        "edgePercent": -3.91,
+        "valueLabel": "negativa",
+        "riskFlag": "nessun segnale forte"
+      }
+    },
+    "reasons": [
+      "televoto nascosto sopra il composite",
+      "Spotify buono"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 15,
+    "country": "Germania",
+    "artist": "Sarah Engels",
+    "song": "Fire",
+    "modelRank": 20,
+    "adjustedCompositeScore": 26.16,
+    "rawCompositeScore": 27.26,
+    "surpriseScore": 25.27,
+    "surpriseBand": "da_monitorare",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 18,
+      "hiddenTelevoteSignal": 4.97,
+      "hiddenRawSignal": 1.1,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 11.37,
+      "spotifyScore": 66.67,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 31.13,
+      "jurySignalScore": 23.38,
+      "youtubeScore": 11.37,
+      "spotifyScore": 66.67,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica",
+      "Spotify buono"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 16,
+    "country": "Norvegia",
+    "artist": "Jonas Lovv",
+    "song": "ya ya ya",
+    "modelRank": 23,
+    "adjustedCompositeScore": 23.92,
+    "rawCompositeScore": 24.92,
+    "surpriseScore": 24.3,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 18,
+      "hiddenTelevoteSignal": 4.63,
+      "hiddenRawSignal": 1,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 13.76,
+      "spotifyScore": 58.33,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 28.55,
+      "jurySignalScore": 21.28,
+      "youtubeScore": 13.76,
+      "spotifyScore": 58.33,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica",
+      "Spotify buono"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 17,
+    "country": "Polonia",
+    "artist": "Alicja",
+    "song": "Pray",
+    "modelRank": 19,
+    "adjustedCompositeScore": 26.75,
+    "rawCompositeScore": 27.86,
+    "surpriseScore": 23.97,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 18,
+      "hiddenTelevoteSignal": 5.32,
+      "hiddenRawSignal": 1.11,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 22.42,
+      "spotifyScore": 47.22,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 32.07,
+      "jurySignalScore": 23.65,
+      "youtubeScore": 22.42,
+      "spotifyScore": 47.22,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 18,
+    "country": "Belgio",
+    "artist": "Essyla",
+    "song": "Dancing on the Ice",
+    "modelRank": 22,
+    "adjustedCompositeScore": 24.39,
+    "rawCompositeScore": 25.41,
+    "surpriseScore": 23.32,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 18,
+      "hiddenTelevoteSignal": 3.41,
+      "hiddenRawSignal": 1.02,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 16.25,
+      "spotifyScore": 52.78,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 27.8,
+      "jurySignalScore": 23.02,
+      "youtubeScore": 16.25,
+      "spotifyScore": 52.78,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica",
+      "Spotify buono"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 19,
+    "country": "Lettonia",
+    "artist": "Atvara",
+    "song": "Ēnā",
+    "modelRank": 26,
+    "adjustedCompositeScore": 22.57,
+    "rawCompositeScore": 23.51,
+    "surpriseScore": 20.01,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 18,
+      "hiddenTelevoteSignal": 0.3,
+      "hiddenRawSignal": 0.94,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 12.33,
+      "spotifyScore": 38.89,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 22.87,
+      "jurySignalScore": 24.15,
+      "youtubeScore": 12.33,
+      "spotifyScore": 38.89,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 20,
+    "country": "Georgia",
+    "artist": "Bzikebi",
+    "song": "On Replay",
+    "modelRank": 27,
+    "adjustedCompositeScore": 22.05,
+    "rawCompositeScore": 22.97,
+    "surpriseScore": 18.39,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 10,
+      "hiddenTelevoteSignal": 9.94,
+      "hiddenRawSignal": 0.92,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 24.84,
+      "spotifyScore": 50,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 31.99,
+      "jurySignalScore": 13.94,
+      "youtubeScore": 24.84,
+      "spotifyScore": 50,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica",
+      "Spotify buono"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 21,
+    "country": "Armenia",
+    "artist": "Simón",
+    "song": "Paloma rumba",
+    "modelRank": 28,
+    "adjustedCompositeScore": 22.04,
+    "rawCompositeScore": 22.96,
+    "surpriseScore": 17.53,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 10,
+      "hiddenTelevoteSignal": 10.14,
+      "hiddenRawSignal": 0.92,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 25.51,
+      "spotifyScore": 41.67,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 32.18,
+      "jurySignalScore": 13.73,
+      "youtubeScore": 25.51,
+      "spotifyScore": 41.67,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 22,
+    "country": "Lussemburgo",
+    "artist": "Eva Marija",
+    "song": "Mother Nature",
+    "modelRank": 33,
+    "adjustedCompositeScore": 17.28,
+    "rawCompositeScore": 18,
+    "surpriseScore": 16.59,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 10,
+      "hiddenTelevoteSignal": 8.23,
+      "hiddenRawSignal": 0.72,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 11.96,
+      "spotifyScore": 50,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 25.51,
+      "jurySignalScore": 10.48,
+      "youtubeScore": 11.96,
+      "spotifyScore": 50,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica",
+      "Spotify buono"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 23,
+    "country": "Ucraina",
+    "artist": "Leléka",
+    "song": "Ridnym",
+    "modelRank": 29,
+    "adjustedCompositeScore": 21.99,
+    "rawCompositeScore": 22.9,
+    "surpriseScore": 16.04,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 10,
+      "hiddenTelevoteSignal": 11.56,
+      "hiddenRawSignal": 0.91,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 32.86,
+      "spotifyScore": 19.44,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 33.55,
+      "jurySignalScore": 12.26,
+      "youtubeScore": 32.86,
+      "spotifyScore": 19.44,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 24,
+    "country": "Lituania",
+    "artist": "Lion Ceccan",
+    "song": "Solo Quieromas",
+    "modelRank": 31,
+    "adjustedCompositeScore": 18.43,
+    "rawCompositeScore": 19.2,
+    "surpriseScore": 14.87,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 10,
+      "hiddenTelevoteSignal": 6.47,
+      "hiddenRawSignal": 0.77,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 12.04,
+      "spotifyScore": 41.67,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 24.9,
+      "jurySignalScore": 13.49,
+      "youtubeScore": 12.04,
+      "spotifyScore": 41.67,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 25,
+    "country": "Azerbaijan",
+    "artist": "Jiva",
+    "song": "Just Go",
+    "modelRank": 32,
+    "adjustedCompositeScore": 17.72,
+    "rawCompositeScore": 18.46,
+    "surpriseScore": 13.42,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 10,
+      "hiddenTelevoteSignal": 5.63,
+      "hiddenRawSignal": 0.74,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 15.02,
+      "spotifyScore": 30.56,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 23.35,
+      "jurySignalScore": 13.57,
+      "youtubeScore": 15.02,
+      "spotifyScore": 30.56,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 26,
+    "country": "San Marino",
+    "artist": "Senhit feat. Boy George",
+    "song": "Superstar",
+    "modelRank": 34,
+    "adjustedCompositeScore": 15.7,
+    "rawCompositeScore": 16.35,
+    "surpriseScore": 13.04,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 10,
+      "hiddenTelevoteSignal": 3.85,
+      "hiddenRawSignal": 0.65,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 7.41,
+      "spotifyScore": 38.89,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 19.55,
+      "jurySignalScore": 13.15,
+      "youtubeScore": 7.41,
+      "spotifyScore": 38.89,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 27,
+    "country": "Estonia",
+    "artist": "Vanilla Ninja",
+    "song": "Too Epic to Be True",
+    "modelRank": 30,
+    "adjustedCompositeScore": 21.52,
+    "rawCompositeScore": 22.42,
+    "surpriseScore": 12.75,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 10,
+      "hiddenTelevoteSignal": 2.17,
+      "hiddenRawSignal": 0.9,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 11.79,
+      "spotifyScore": 38.89,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 23.69,
+      "jurySignalScore": 21.15,
+      "youtubeScore": 11.79,
+      "spotifyScore": 38.89,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 28,
+    "country": "Svizzera",
+    "artist": "Veronica Fusaro",
+    "song": "Alice",
+    "modelRank": 35,
+    "adjustedCompositeScore": 13.16,
+    "rawCompositeScore": 13.71,
+    "surpriseScore": 7.62,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 10,
+      "hiddenTelevoteSignal": 0,
+      "hiddenRawSignal": 0.55,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 18.56,
+      "spotifyScore": 0,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 4,
+      "outsiderPenalty": 0
+    },
+    "signals": {
+      "televoteSignalScore": 12.72,
+      "jurySignalScore": 14.7,
+      "youtubeScore": 18.56,
+      "spotifyScore": 0,
+      "bestValueMarket": null
+    },
+    "reasons": [
+      "seconda metà classifica"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 29,
+    "country": "Australia",
+    "artist": "Delta Goodrem",
+    "song": "Eclipse",
+    "modelRank": 3,
+    "adjustedCompositeScore": 62.54,
+    "rawCompositeScore": 62.54,
+    "surpriseScore": 5.33,
+    "surpriseBand": "debole",
+    "profile": "jury_heavy",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 0,
+      "hiddenTelevoteSignal": 0,
+      "hiddenRawSignal": 0,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 29.19,
+      "spotifyScore": 58.33,
+      "valueEdgeScore": 100,
+      "confidencePenalty": 0,
+      "outsiderPenalty": 22
+    },
+    "signals": {
+      "televoteSignalScore": 40.48,
+      "jurySignalScore": 84.6,
+      "youtubeScore": 29.19,
+      "spotifyScore": 58.33,
+      "bestValueMarket": {
+        "market": "Top 5",
+        "odds": 4.5,
+        "modelProbabilityPercent": 44.33,
+        "impliedProbabilityPercent": 22.22,
+        "edgePercent": 22.11,
+        "valueLabel": "value alta",
+        "riskFlag": "edge interessante"
+      }
+    },
+    "reasons": [
+      "Spotify buono",
+      "edge positivo su Top 5",
+      "non è outsider: già troppo alta nel modello"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 30,
+    "country": "Francia",
+    "artist": "Monroe",
+    "song": "Regarde !",
+    "modelRank": 1,
+    "adjustedCompositeScore": 65.89,
+    "rawCompositeScore": 65.89,
+    "surpriseScore": 0.99,
+    "surpriseBand": "debole",
+    "profile": "jury_heavy",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 0,
+      "hiddenTelevoteSignal": 0,
+      "hiddenRawSignal": 0,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 39.51,
+      "spotifyScore": 61.11,
+      "valueEdgeScore": 69.4,
+      "confidencePenalty": 0,
+      "outsiderPenalty": 22
+    },
+    "signals": {
+      "televoteSignalScore": 43.69,
+      "jurySignalScore": 88.09,
+      "youtubeScore": 39.51,
+      "spotifyScore": 61.11,
+      "bestValueMarket": {
+        "market": "Top 10",
+        "odds": 1.28,
+        "modelProbabilityPercent": 92,
+        "impliedProbabilityPercent": 78.13,
+        "edgePercent": 13.88,
+        "valueLabel": "value media",
+        "riskFlag": "edge interessante"
+      }
+    },
+    "reasons": [
+      "Spotify buono",
+      "edge positivo su Top 10",
+      "non è outsider: già troppo alta nel modello"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 31,
+    "country": "Finlandia",
+    "artist": "Linda Lampenius & pp",
+    "song": "Liekinheitin",
+    "modelRank": 2,
+    "adjustedCompositeScore": 64.05,
+    "rawCompositeScore": 64.05,
+    "surpriseScore": 0,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 0,
+      "hiddenTelevoteSignal": 0,
+      "hiddenRawSignal": 0,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 56.03,
+      "spotifyScore": 83.33,
+      "valueEdgeScore": 1.1,
+      "confidencePenalty": 0,
+      "outsiderPenalty": 22
+    },
+    "signals": {
+      "televoteSignalScore": 59.77,
+      "jurySignalScore": 68.33,
+      "youtubeScore": 56.03,
+      "spotifyScore": 83.33,
+      "bestValueMarket": {
+        "market": "Top 10",
+        "odds": 1.15,
+        "modelProbabilityPercent": 87.18,
+        "impliedProbabilityPercent": 86.96,
+        "edgePercent": 0.22,
+        "valueLabel": "neutra",
+        "riskFlag": "nessun segnale forte"
+      }
+    },
+    "reasons": [
+      "Spotify buono",
+      "non è outsider: già troppo alta nel modello"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 32,
+    "country": "Italia",
+    "artist": "Sal Da Vinci",
+    "song": "Per Sempre si",
+    "modelRank": 4,
+    "adjustedCompositeScore": 56.83,
+    "rawCompositeScore": 56.83,
+    "surpriseScore": 0,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 100,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 0,
+      "hiddenTelevoteSignal": 11.99,
+      "hiddenRawSignal": 0,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 51.95,
+      "spotifyScore": 100,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 0,
+      "outsiderPenalty": 22
+    },
+    "signals": {
+      "televoteSignalScore": 68.82,
+      "jurySignalScore": 44.84,
+      "youtubeScore": 51.95,
+      "spotifyScore": 100,
+      "bestValueMarket": {
+        "market": "Top 5",
+        "odds": 3,
+        "modelProbabilityPercent": 31.03,
+        "impliedProbabilityPercent": 33.33,
+        "edgePercent": -2.3,
+        "valueLabel": "negativa",
+        "riskFlag": "nessun segnale forte"
+      }
+    },
+    "reasons": [
+      "Spotify buono",
+      "non è outsider: già troppo alta nel modello"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 33,
+    "country": "Grecia",
+    "artist": "Akylas",
+    "song": "Ferto",
+    "modelRank": 5,
+    "adjustedCompositeScore": 50.69,
+    "rawCompositeScore": 50.69,
+    "surpriseScore": 0,
+    "surpriseBand": "debole",
+    "profile": "televote_heavy",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 0,
+      "hiddenTelevoteSignal": 14.36,
+      "hiddenRawSignal": 0,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 63.56,
+      "spotifyScore": 66.67,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 0,
+      "outsiderPenalty": 22
+    },
+    "signals": {
+      "televoteSignalScore": 65.05,
+      "jurySignalScore": 36.33,
+      "youtubeScore": 63.56,
+      "spotifyScore": 66.67,
+      "bestValueMarket": {
+        "market": "Top 3",
+        "odds": 3,
+        "modelProbabilityPercent": 13.35,
+        "impliedProbabilityPercent": 33.33,
+        "edgePercent": -19.98,
+        "valueLabel": "negativa",
+        "riskFlag": "nessun segnale forte"
+      }
+    },
+    "reasons": [
+      "televoto nascosto sopra il composite",
+      "Spotify buono",
+      "non è outsider: già troppo alta nel modello"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 34,
+    "country": "Svezia",
+    "artist": "FELICIA",
+    "song": "My system",
+    "modelRank": 6,
+    "adjustedCompositeScore": 46.54,
+    "rawCompositeScore": 46.54,
+    "surpriseScore": 0,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 0,
+      "hiddenTelevoteSignal": 6.81,
+      "hiddenRawSignal": 0,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 33.38,
+      "spotifyScore": 88.89,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 0,
+      "outsiderPenalty": 22
+    },
+    "signals": {
+      "televoteSignalScore": 53.35,
+      "jurySignalScore": 39.73,
+      "youtubeScore": 33.38,
+      "spotifyScore": 88.89,
+      "bestValueMarket": {
+        "market": "Top 3",
+        "odds": 4.5,
+        "modelProbabilityPercent": 10.3,
+        "impliedProbabilityPercent": 22.22,
+        "edgePercent": -11.92,
+        "valueLabel": "negativa",
+        "riskFlag": "nessun segnale forte"
+      }
+    },
+    "reasons": [
+      "Spotify buono",
+      "non è outsider: già troppo alta nel modello"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  },
+  {
+    "surpriseRank": 35,
+    "country": "Danimarca",
+    "artist": "Søren Torpegaard Lund",
+    "song": "Før vi går hjem",
+    "modelRank": 7,
+    "adjustedCompositeScore": 45.5,
+    "rawCompositeScore": 45.5,
+    "surpriseScore": 0,
+    "surpriseBand": "debole",
+    "profile": "balanced",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "rankZoneBonus": 0,
+      "hiddenTelevoteSignal": 3.97,
+      "hiddenRawSignal": 0,
+      "growthScore": 0,
+      "engagementScore": 0,
+      "velocityScore": 0,
+      "youtubeScore": 44.4,
+      "spotifyScore": 72.22,
+      "valueEdgeScore": 0,
+      "confidencePenalty": 0,
+      "outsiderPenalty": 22
+    },
+    "signals": {
+      "televoteSignalScore": 49.47,
+      "jurySignalScore": 41.53,
+      "youtubeScore": 44.4,
+      "spotifyScore": 72.22,
+      "bestValueMarket": {
+        "market": "Top 3",
+        "odds": 5,
+        "modelProbabilityPercent": 9.65,
+        "impliedProbabilityPercent": 20,
+        "edgePercent": -10.35,
+        "valueLabel": "negativa",
+        "riskFlag": "nessun segnale forte"
+      }
+    },
+    "reasons": [
+      "Spotify buono",
+      "non è outsider: già troppo alta nel modello"
+    ],
+    "note": "Surprise Score = indicatore sperimentale per trovare outsider/sorprese. Non sostituisce il Composite Score."
+  }
+]

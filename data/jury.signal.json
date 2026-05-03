@@ -1,0 +1,910 @@
+[
+  {
+    "country": "Francia",
+    "artist": "Monroe",
+    "song": "Regarde !",
+    "juryOddsScore": 92.26,
+    "juryWinnerOdds": 3.25,
+    "juryWinnerImpliedPercent": 30.77,
+    "labelScore": 90,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 95.87,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 92.26,
+      "labelComponent": 90,
+      "bookmakerJuryComponent": 95.87,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 88.09,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Australia",
+    "artist": "Delta Goodrem",
+    "song": "Eclipse",
+    "juryOddsScore": 100,
+    "juryWinnerOdds": 3,
+    "juryWinnerImpliedPercent": 33.33,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 95.38,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 100,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 95.38,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 84.6,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Finlandia",
+    "artist": "Linda Lampenius & pp",
+    "song": "Liekinheitin",
+    "juryOddsScore": 49.7,
+    "juryWinnerOdds": 6,
+    "juryWinnerImpliedPercent": 16.67,
+    "labelScore": 100,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 100,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 49.7,
+      "labelComponent": 100,
+      "bookmakerJuryComponent": 100,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 68.33,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Italia",
+    "artist": "Sal Da Vinci",
+    "song": "Per Sempre si",
+    "juryOddsScore": 2.41,
+    "juryWinnerOdds": 100,
+    "juryWinnerImpliedPercent": 1,
+    "labelScore": 90,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 97.87,
+    "performanceScore": 64.5,
+    "performanceStatus": "stimato",
+    "performanceConfidence": "media",
+    "components": {
+      "juryOddsComponent": 2.41,
+      "labelComponent": 90,
+      "bookmakerJuryComponent": 97.87,
+      "performanceComponent": 64.5,
+      "performanceWeight": 0.16
+    },
+    "jurySignalScore": 44.84,
+    "warnings": []
+  },
+  {
+    "country": "Danimarca",
+    "artist": "Søren Torpegaard Lund",
+    "song": "Før vi går hjem",
+    "juryOddsScore": 24.55,
+    "juryWinnerOdds": 12,
+    "juryWinnerImpliedPercent": 8.33,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 78.84,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 24.55,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 78.84,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 41.53,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Svezia",
+    "artist": "FELICIA",
+    "song": "My system",
+    "juryOddsScore": 5.43,
+    "juryWinnerOdds": 50,
+    "juryWinnerImpliedPercent": 2,
+    "labelScore": 90,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 82.93,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 5.43,
+      "labelComponent": 90,
+      "bookmakerJuryComponent": 82.93,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 39.73,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Grecia",
+    "artist": "Akylas",
+    "song": "Ferto",
+    "juryOddsScore": 2.41,
+    "juryWinnerOdds": 100,
+    "juryWinnerImpliedPercent": 1,
+    "labelScore": 100,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 64.36,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 2.41,
+      "labelComponent": 100,
+      "bookmakerJuryComponent": 64.36,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 36.33,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Rep Ceca",
+    "artist": "Daniel Zizica",
+    "song": "Cross Roads",
+    "juryOddsScore": 18.26,
+    "juryWinnerOdds": 16,
+    "juryWinnerImpliedPercent": 6.25,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 46.49,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 18.26,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 46.49,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 31.82,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Romania",
+    "artist": "Alexandra Căpitănescu",
+    "song": "Choke Me",
+    "juryOddsScore": 2.41,
+    "juryWinnerOdds": 100,
+    "juryWinnerImpliedPercent": 1,
+    "labelScore": 100,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 32.75,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 2.41,
+      "labelComponent": 100,
+      "bookmakerJuryComponent": 32.75,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 30.08,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Cipro",
+    "artist": "Antigoni",
+    "song": "Jalla",
+    "juryOddsScore": 0.91,
+    "juryWinnerOdds": 200,
+    "juryWinnerImpliedPercent": 0.5,
+    "labelScore": 100,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 29.82,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0.91,
+      "labelComponent": 100,
+      "bookmakerJuryComponent": 29.82,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 28.71,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Lettonia",
+    "artist": "Atvara",
+    "song": "Ēnā",
+    "juryOddsScore": 2.41,
+    "juryWinnerOdds": 100,
+    "juryWinnerImpliedPercent": 1,
+    "labelScore": 100,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 2.8,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 2.41,
+      "labelComponent": 100,
+      "bookmakerJuryComponent": 2.8,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 24.15,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Polonia",
+    "artist": "Alicja",
+    "song": "Pray",
+    "juryOddsScore": 0,
+    "juryWinnerOdds": 500,
+    "juryWinnerImpliedPercent": 0.2,
+    "labelScore": 100,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 6.67,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0,
+      "labelComponent": 100,
+      "bookmakerJuryComponent": 6.67,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 23.65,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Germania",
+    "artist": "Sarah Engels",
+    "song": "Fire",
+    "juryOddsScore": 0,
+    "juryWinnerOdds": 500,
+    "juryWinnerImpliedPercent": 0.2,
+    "labelScore": 100,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 5.33,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0,
+      "labelComponent": 100,
+      "bookmakerJuryComponent": 5.33,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 23.38,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Belgio",
+    "artist": "Essyla",
+    "song": "Dancing on the Ice",
+    "juryOddsScore": 0,
+    "juryWinnerOdds": 500,
+    "juryWinnerImpliedPercent": 0.2,
+    "labelScore": 100,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 3.47,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0,
+      "labelComponent": 100,
+      "bookmakerJuryComponent": 3.47,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 23.02,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Austria",
+    "artist": "Cosmó",
+    "song": "Tanzschein",
+    "juryOddsScore": 0,
+    "juryWinnerOdds": 500,
+    "juryWinnerImpliedPercent": 0.2,
+    "labelScore": 90,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 5.63,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0,
+      "labelComponent": 90,
+      "bookmakerJuryComponent": 5.63,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 21.57,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Norvegia",
+    "artist": "Jonas Lovv",
+    "song": "ya ya ya",
+    "juryOddsScore": 0,
+    "juryWinnerOdds": 500,
+    "juryWinnerImpliedPercent": 0.2,
+    "labelScore": 90,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 4.13,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0,
+      "labelComponent": 90,
+      "bookmakerJuryComponent": 4.13,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 21.28,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Estonia",
+    "artist": "Vanilla Ninja",
+    "song": "Too Epic to Be True",
+    "juryOddsScore": 0,
+    "juryWinnerOdds": 500,
+    "juryWinnerImpliedPercent": 0.2,
+    "labelScore": 90,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 3.47,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0,
+      "labelComponent": 90,
+      "bookmakerJuryComponent": 3.47,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 21.15,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Portogallo",
+    "artist": "Bandidos do Cante",
+    "song": "Rosa",
+    "juryOddsScore": 0,
+    "juryWinnerOdds": 500,
+    "juryWinnerImpliedPercent": 0.2,
+    "labelScore": 90,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 3.47,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0,
+      "labelComponent": 90,
+      "bookmakerJuryComponent": 3.47,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 21.15,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Malta",
+    "artist": "AIDAN",
+    "song": "Bella",
+    "juryOddsScore": 5.43,
+    "juryWinnerOdds": 50,
+    "juryWinnerImpliedPercent": 2,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 20.53,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 5.43,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 20.53,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 19.91,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Israele",
+    "artist": "Noam Bettan",
+    "song": "Michelle",
+    "juryOddsScore": 0.91,
+    "juryWinnerOdds": 200,
+    "juryWinnerImpliedPercent": 0.5,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 30,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0.91,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 30,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 19.4,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Serbia",
+    "artist": "Lavina",
+    "song": "Kraj mene",
+    "juryOddsScore": 0,
+    "juryWinnerOdds": 500,
+    "juryWinnerImpliedPercent": 0.2,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 26.67,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 26.67,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 18.26,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Bulgaria",
+    "artist": "Dara",
+    "song": "Bangaranga",
+    "juryOddsScore": 0.91,
+    "juryWinnerOdds": 200,
+    "juryWinnerImpliedPercent": 0.5,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 19.42,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0.91,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 19.42,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 17.31,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Croazia",
+    "artist": "Lelek",
+    "song": "Andromeda",
+    "juryOddsScore": 2.41,
+    "juryWinnerOdds": 100,
+    "juryWinnerImpliedPercent": 1,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 4.44,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 2.41,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 4.44,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 15.14,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Albania",
+    "artist": "Alis",
+    "song": "Nân",
+    "juryOddsScore": 0,
+    "juryWinnerOdds": 500,
+    "juryWinnerImpliedPercent": 0.2,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 10,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 10,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 14.97,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Gran Bretagna",
+    "artist": "Look Mum No Computer",
+    "song": "Eins Zwei Drei",
+    "juryOddsScore": 0.91,
+    "juryWinnerOdds": 200,
+    "juryWinnerImpliedPercent": 0.5,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 7.6,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0.91,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 7.6,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 14.97,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Svizzera",
+    "artist": "Veronica Fusaro",
+    "song": "Alice",
+    "juryOddsScore": 0.91,
+    "juryWinnerOdds": 200,
+    "juryWinnerImpliedPercent": 0.5,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 6.22,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0.91,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 6.22,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 14.7,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Moldova",
+    "artist": "Satoshi",
+    "song": "Viva, Moldova!",
+    "juryOddsScore": 0,
+    "juryWinnerOdds": 500,
+    "juryWinnerImpliedPercent": 0.2,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 6.18,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 6.18,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 14.21,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Georgia",
+    "artist": "Bzikebi",
+    "song": "On Replay",
+    "juryOddsScore": 0,
+    "juryWinnerOdds": 500,
+    "juryWinnerImpliedPercent": 0.2,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 4.8,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 4.8,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 13.94,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Armenia",
+    "artist": "Simón",
+    "song": "Paloma rumba",
+    "juryOddsScore": 0,
+    "juryWinnerOdds": 500,
+    "juryWinnerImpliedPercent": 0.2,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 3.73,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 3.73,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 13.73,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Azerbaijan",
+    "artist": "Jiva",
+    "song": "Just Go",
+    "juryOddsScore": 0,
+    "juryWinnerOdds": 500,
+    "juryWinnerImpliedPercent": 0.2,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 2.93,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 2.93,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 13.57,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Lituania",
+    "artist": "Lion Ceccan",
+    "song": "Solo Quieromas",
+    "juryOddsScore": 0.4,
+    "juryWinnerOdds": 300,
+    "juryWinnerImpliedPercent": 0.33,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 1.47,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0.4,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 1.47,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 13.49,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Montenegro",
+    "artist": "Tamara Živković",
+    "song": "Nova Zora",
+    "juryOddsScore": 0,
+    "juryWinnerOdds": 500,
+    "juryWinnerImpliedPercent": 0.2,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 2.27,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 2.27,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 13.44,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "San Marino",
+    "artist": "Senhit feat. Boy George",
+    "song": "Superstar",
+    "juryOddsScore": 0,
+    "juryWinnerOdds": 500,
+    "juryWinnerImpliedPercent": 0.2,
+    "labelScore": 50,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 0.8,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0,
+      "labelComponent": 50,
+      "bookmakerJuryComponent": 0.8,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 13.15,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Ucraina",
+    "artist": "Leléka",
+    "song": "Ridnym",
+    "juryOddsScore": 2.41,
+    "juryWinnerOdds": 100,
+    "juryWinnerImpliedPercent": 1,
+    "labelScore": 30,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 8.8,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 2.41,
+      "labelComponent": 30,
+      "bookmakerJuryComponent": 8.8,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 12.26,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  },
+  {
+    "country": "Lussemburgo",
+    "artist": "Eva Marija",
+    "song": "Mother Nature",
+    "juryOddsScore": 0.91,
+    "juryWinnerOdds": 200,
+    "juryWinnerImpliedPercent": 0.5,
+    "labelScore": 30,
+    "labelBonusPoints": null,
+    "labelTier": null,
+    "bookmakerJuryScore": 3.78,
+    "performanceScore": 41.5,
+    "performanceStatus": "da_valutare",
+    "performanceConfidence": "debole",
+    "components": {
+      "juryOddsComponent": 0.91,
+      "labelComponent": 30,
+      "bookmakerJuryComponent": 3.78,
+      "performanceComponent": 41.5,
+      "performanceWeight": 0.08
+    },
+    "jurySignalScore": 10.48,
+    "warnings": [
+      "performance neutra da valutare"
+    ]
+  }
+]

@@ -1,0 +1,1198 @@
+[
+  {
+    "country": "Italia",
+    "artist": "Sal Da Vinci",
+    "song": "Per Sempre si",
+    "query": "track:Per Sempre si artist:Sal Da Vinci",
+    "candidates": [
+      {
+        "spotifyTrackId": "5W1mx7Oeg2HxmASrth1nTt",
+        "name": "Per sempre sì",
+        "artists": "Sal Da Vinci",
+        "album": "Per sempre sì",
+        "releaseDate": "2026-02-25",
+        "popularity": 78,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/5W1mx7Oeg2HxmASrth1nTt"
+      },
+      {
+        "spotifyTrackId": "1XCEKTb3YFkAM0ISytKM5h",
+        "name": "Per sempre sì - Eurovision 2026 - Italy / Karaoke",
+        "artists": "Sal Da Vinci",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 15,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/1XCEKTb3YFkAM0ISytKM5h"
+      },
+      {
+        "spotifyTrackId": "3lMMSM6jhTnddh0Z40yN44",
+        "name": "Per sempre sì",
+        "artists": "Sal Da Vinci",
+        "album": "Pasquetta 2026",
+        "releaseDate": "2026-03-23",
+        "popularity": 20,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/3lMMSM6jhTnddh0Z40yN44"
+      }
+    ]
+  },
+  {
+    "country": "Finlandia",
+    "artist": "Linda Lampenius & pp",
+    "song": "Liekinheitin",
+    "query": "track:Liekinheitin artist:Linda Lampenius & pp",
+    "candidates": []
+  },
+  {
+    "country": "Grecia",
+    "artist": "Akylas",
+    "song": "Ferto",
+    "query": "track:Ferto artist:Akylas",
+    "candidates": [
+      {
+        "spotifyTrackId": "0LStLUCQgbv6WIEO2fFAO5",
+        "name": "Ferto",
+        "artists": "Akylas",
+        "album": "Ferto",
+        "releaseDate": "2026-02-15",
+        "popularity": 65,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/0LStLUCQgbv6WIEO2fFAO5"
+      },
+      {
+        "spotifyTrackId": "69MViMBDDImTGAhYqGE4IN",
+        "name": "Ferto - Eurovision 2026 - Greece / Karaoke",
+        "artists": "Akylas",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 18,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/69MViMBDDImTGAhYqGE4IN"
+      }
+    ]
+  },
+  {
+    "country": "Svezia",
+    "artist": "FELICIA",
+    "song": "My system",
+    "query": "track:My system artist:FELICIA",
+    "candidates": [
+      {
+        "spotifyTrackId": "1XmLPHkuv95o5NUodggzfv",
+        "name": "My System",
+        "artists": "FELICIA",
+        "album": "My System",
+        "releaseDate": "2026-02-06",
+        "popularity": 74,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/1XmLPHkuv95o5NUodggzfv"
+      },
+      {
+        "spotifyTrackId": "74s87wGi4ZIqgoBPg7fzyj",
+        "name": "My System",
+        "artists": "FELICIA",
+        "album": "My System (Acoustic)",
+        "releaseDate": "2026-04-10",
+        "popularity": 59,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/74s87wGi4ZIqgoBPg7fzyj"
+      },
+      {
+        "spotifyTrackId": "1f6zAv2dHr5yKfIzeLleHP",
+        "name": "My System - Acoustic",
+        "artists": "FELICIA",
+        "album": "My System (Acoustic)",
+        "releaseDate": "2026-04-10",
+        "popularity": 44,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/1f6zAv2dHr5yKfIzeLleHP"
+      }
+    ]
+  },
+  {
+    "country": "Francia",
+    "artist": "Monroe",
+    "song": "Regarde !",
+    "query": "track:Regarde ! artist:Monroe",
+    "candidates": [
+      {
+        "spotifyTrackId": "6cjjQg0SAlX7ahvYWuRPXz",
+        "name": "REGARDE !",
+        "artists": "Monroe",
+        "album": "REGARDE !",
+        "releaseDate": "2026-03-06",
+        "popularity": 63,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/6cjjQg0SAlX7ahvYWuRPXz"
+      },
+      {
+        "spotifyTrackId": "40H7qAhs3DhDo1MdSdAdzl",
+        "name": "REGARDE !",
+        "artists": "Monroe",
+        "album": "REGARDE !",
+        "releaseDate": "2026-03-20",
+        "popularity": 27,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/40H7qAhs3DhDo1MdSdAdzl"
+      },
+      {
+        "spotifyTrackId": "4A7VICO7dPxcx4h6QXSDUJ",
+        "name": "REGARDE !",
+        "artists": "Monroe",
+        "album": "REGARDE !",
+        "releaseDate": "2026-04-15",
+        "popularity": 19,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/4A7VICO7dPxcx4h6QXSDUJ"
+      },
+      {
+        "spotifyTrackId": "5i7GNoAlYhoeRDIy9atSsW",
+        "name": "REGARDE ! - Piano version",
+        "artists": "Monroe",
+        "album": "REGARDE !",
+        "releaseDate": "2026-04-15",
+        "popularity": 23,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/5i7GNoAlYhoeRDIy9atSsW"
+      },
+      {
+        "spotifyTrackId": "0LEc5Z5g6UYz8Y5xUQCmAg",
+        "name": "REGARDE ! - Instrumental",
+        "artists": "Monroe",
+        "album": "REGARDE !",
+        "releaseDate": "2026-04-15",
+        "popularity": 15,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/0LEc5Z5g6UYz8Y5xUQCmAg"
+      }
+    ]
+  },
+  {
+    "country": "Danimarca",
+    "artist": "Søren Torpegaard Lund",
+    "song": "Før vi går hjem",
+    "query": "track:Før vi går hjem artist:Søren Torpegaard Lund",
+    "candidates": [
+      {
+        "spotifyTrackId": "6KnX2pkecFELGtegM26ezf",
+        "name": "Før Vi Går Hjem",
+        "artists": "Søren Torpegaard Lund",
+        "album": "Før Vi Går Hjem",
+        "releaseDate": "2026-01-22",
+        "popularity": 67,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/6KnX2pkecFELGtegM26ezf"
+      },
+      {
+        "spotifyTrackId": "48MnPA9HC6QDTW0AckRUyO",
+        "name": "Før Vi Går Hjem - Eurovision 2026 - Denmark / Karaoke",
+        "artists": "Søren Torpegaard Lund",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 22,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/48MnPA9HC6QDTW0AckRUyO"
+      }
+    ]
+  },
+  {
+    "country": "Australia",
+    "artist": "Delta Goodrem",
+    "song": "Eclipse",
+    "query": "track:Eclipse artist:Delta Goodrem",
+    "candidates": [
+      {
+        "spotifyTrackId": "2pJ0Ji9nkohwuKMuyNhiwo",
+        "name": "Eclipse",
+        "artists": "Delta Goodrem",
+        "album": "Eclipse",
+        "releaseDate": "2026-03-01",
+        "popularity": 62,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/2pJ0Ji9nkohwuKMuyNhiwo"
+      },
+      {
+        "spotifyTrackId": "1pTNFk0vk4FjLfmiKeasG7",
+        "name": "Eclipse - Steve Anderson Remix",
+        "artists": "Delta Goodrem, Steve Anderson",
+        "album": "Eclipse (Steve Anderson Remix)",
+        "releaseDate": "2026-04-03",
+        "popularity": 41,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/1pTNFk0vk4FjLfmiKeasG7"
+      },
+      {
+        "spotifyTrackId": "2yQo1LVBt2NqdnKLUqHcKv",
+        "name": "Eclipse - Eurovision 2026 - Australia / Karaoke",
+        "artists": "Delta Goodrem",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 20,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/2yQo1LVBt2NqdnKLUqHcKv"
+      },
+      {
+        "spotifyTrackId": "3yKjqkobILwQq2fqHTlHMA",
+        "name": "Eclipse",
+        "artists": "Delta Goodrem",
+        "album": "Eclipse (Steve Anderson Remix)",
+        "releaseDate": "2026-04-03",
+        "popularity": 27,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/3yKjqkobILwQq2fqHTlHMA"
+      }
+    ]
+  },
+  {
+    "country": "Cipro",
+    "artist": "Antigoni",
+    "song": "Jalla",
+    "query": "track:Jalla artist:Antigoni",
+    "candidates": [
+      {
+        "spotifyTrackId": "1h2xmg6pH7r5pr2prKmWGc",
+        "name": "JALLA",
+        "artists": "Antigoni",
+        "album": "JALLA",
+        "releaseDate": "2026-02-08",
+        "popularity": 66,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/1h2xmg6pH7r5pr2prKmWGc"
+      },
+      {
+        "spotifyTrackId": "6ampcHrgODVEK0FEPoqjiG",
+        "name": "JALLA - Eurovision 2026 - Cyprus / Karaoke",
+        "artists": "Antigoni",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 20,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/6ampcHrgODVEK0FEPoqjiG"
+      }
+    ]
+  },
+  {
+    "country": "Israele",
+    "artist": "Noam Bettan",
+    "song": "Michelle",
+    "query": "track:Michelle artist:Noam Bettan",
+    "candidates": [
+      {
+        "spotifyTrackId": "22g4vKHFze17AV7vnequhG",
+        "name": "Michelle",
+        "artists": "Noam Bettan, כאן - תאגיד השידור הישראלי",
+        "album": "Michelle",
+        "releaseDate": "2026-03-05",
+        "popularity": 67,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/22g4vKHFze17AV7vnequhG"
+      },
+      {
+        "spotifyTrackId": "1869JUIplpDiolKiRPfEi8",
+        "name": "Michelle - Eurovision 2026 - Israel / Karaoke",
+        "artists": "Noam Bettan",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 15,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/1869JUIplpDiolKiRPfEi8"
+      }
+    ]
+  },
+  {
+    "country": "Serbia",
+    "artist": "Lavina",
+    "song": "Kraj mene",
+    "query": "track:Kraj mene artist:Lavina",
+    "candidates": [
+      {
+        "spotifyTrackId": "3cnVAUGWZcXNqojO8PfYOu",
+        "name": "Kraj mene",
+        "artists": "Lavina",
+        "album": "Kraj mene",
+        "releaseDate": "2026-02-02",
+        "popularity": 57,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/3cnVAUGWZcXNqojO8PfYOu"
+      },
+      {
+        "spotifyTrackId": "5mwlSVsYahHnYCuEH7CZnh",
+        "name": "Kraj mene - English Version",
+        "artists": "Lavina",
+        "album": "Kraj mene (English Version)",
+        "releaseDate": "2026-04-14",
+        "popularity": 33,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/5mwlSVsYahHnYCuEH7CZnh"
+      },
+      {
+        "spotifyTrackId": "7LQ0gb9sWN5dQ6Wp2jq8ml",
+        "name": "Kraj mene - Eurovision 2026 - Serbia / Karaoke",
+        "artists": "Lavina",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 15,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/7LQ0gb9sWN5dQ6Wp2jq8ml"
+      }
+    ]
+  },
+  {
+    "country": "Romania",
+    "artist": "Alexandra Căpitănescu",
+    "song": "Choke Me",
+    "query": "track:Choke Me artist:Alexandra Căpitănescu",
+    "candidates": [
+      {
+        "spotifyTrackId": "0itI8ykSUDp4dfwiHY6fnw",
+        "name": "Choke Me",
+        "artists": "Alexandra Căpitănescu",
+        "album": "Choke Me",
+        "releaseDate": "2026-02-13",
+        "popularity": 63,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/0itI8ykSUDp4dfwiHY6fnw"
+      },
+      {
+        "spotifyTrackId": "4j20teqYkBBNsSBhNPlPlh",
+        "name": "Choke Me - Piano Version",
+        "artists": "Alexandra Căpitănescu",
+        "album": "Choke Me (Piano Version)",
+        "releaseDate": "2026-04-16",
+        "popularity": 29,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/4j20teqYkBBNsSBhNPlPlh"
+      },
+      {
+        "spotifyTrackId": "4qCWBgDZUdud0O13wuxJk1",
+        "name": "Choke Me",
+        "artists": "Alexandra Căpitănescu",
+        "album": "Spring Mix 2026",
+        "releaseDate": "2026-04-17",
+        "popularity": 1,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/4qCWBgDZUdud0O13wuxJk1"
+      },
+      {
+        "spotifyTrackId": "5m8ON9WbQPoYfGhNaWyvv9",
+        "name": "Choke Me",
+        "artists": "Alexandra Căpitănescu",
+        "album": "Best Eurovision Rock Songs",
+        "releaseDate": "2026-03-20",
+        "popularity": 3,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/5m8ON9WbQPoYfGhNaWyvv9"
+      }
+    ]
+  },
+  {
+    "country": "Bulgaria",
+    "artist": "Dara",
+    "song": "Bangaranga",
+    "query": "track:Bangaranga artist:Dara",
+    "candidates": [
+      {
+        "spotifyTrackId": "6SvlfrQYzUsW5UQUpUpy26",
+        "name": "Bangaranga",
+        "artists": "DARA",
+        "album": "Bangaranga",
+        "releaseDate": "2026-03-02",
+        "popularity": 65,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/6SvlfrQYzUsW5UQUpUpy26"
+      },
+      {
+        "spotifyTrackId": "1Sg4jPe4p92Wo3Mmf3XjRi",
+        "name": "Bangaranga - Eurovision 2026 - Bulgaria / Karaoke",
+        "artists": "DARA",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 21,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/1Sg4jPe4p92Wo3Mmf3XjRi"
+      }
+    ]
+  },
+  {
+    "country": "Ucraina",
+    "artist": "Leléka",
+    "song": "Ridnym",
+    "query": "track:Ridnym artist:Leléka",
+    "candidates": [
+      {
+        "spotifyTrackId": "44DemLB8ChS8AaN9haWsgU",
+        "name": "Ridnym - Eurovision Version",
+        "artists": "Leléka",
+        "album": "Ridnym (Eurovision Version)",
+        "releaseDate": "2026-03-09",
+        "popularity": 54,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/44DemLB8ChS8AaN9haWsgU"
+      },
+      {
+        "spotifyTrackId": "52IlNxHUoQ3ZZyw9atSGVN",
+        "name": "Ridnym",
+        "artists": "Leléka",
+        "album": "Ridnym",
+        "releaseDate": "2026-01-16",
+        "popularity": 48,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/52IlNxHUoQ3ZZyw9atSGVN"
+      },
+      {
+        "spotifyTrackId": "3LpzAqkCYicTSjtEvtfLhM",
+        "name": "Ridnym - Eurovision 2026 - Ukraine / Karaoke",
+        "artists": "Leléka",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 16,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/3LpzAqkCYicTSjtEvtfLhM"
+      }
+    ]
+  },
+  {
+    "country": "Albania",
+    "artist": "Alis",
+    "song": "Nân",
+    "query": "track:Nân artist:Alis",
+    "candidates": [
+      {
+        "spotifyTrackId": "40vsOMljwhHCibpToRULGo",
+        "name": "Nân",
+        "artists": "Alis",
+        "album": "Nân",
+        "releaseDate": "2025-12-05",
+        "popularity": 60,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/40vsOMljwhHCibpToRULGo"
+      },
+      {
+        "spotifyTrackId": "2ARxaiwmejPJIUJctf3z4U",
+        "name": "Nân piano version",
+        "artists": "Alis",
+        "album": "Nân piano version",
+        "releaseDate": "2026-03-29",
+        "popularity": 28,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/2ARxaiwmejPJIUJctf3z4U"
+      },
+      {
+        "spotifyTrackId": "3pv7Q5v2dpdefwdWIvE7yH",
+        "name": "Shake It Off (Taylor's Version)",
+        "artists": "Taylor Swift",
+        "album": "1989 (Taylor's Version)",
+        "releaseDate": "2023-10-26",
+        "popularity": 70,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/3pv7Q5v2dpdefwdWIvE7yH"
+      },
+      {
+        "spotifyTrackId": "0cqRj7pUJDkTCEsJkx8snD",
+        "name": "Shake It Off",
+        "artists": "Taylor Swift",
+        "album": "1989 (Deluxe)",
+        "releaseDate": "2014-01-01",
+        "popularity": 83,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/0cqRj7pUJDkTCEsJkx8snD"
+      },
+      {
+        "spotifyTrackId": "1P17dC1amhFzptugyAO7Il",
+        "name": "Look What You Made Me Do",
+        "artists": "Taylor Swift",
+        "album": "reputation",
+        "releaseDate": "2017-11-10",
+        "popularity": 79,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/1P17dC1amhFzptugyAO7Il"
+      }
+    ]
+  },
+  {
+    "country": "Rep Ceca",
+    "artist": "Daniel Zizica",
+    "song": "Cross Roads",
+    "query": "track:Cross Roads artist:Daniel Zizica",
+    "candidates": []
+  },
+  {
+    "country": "Svizzera",
+    "artist": "Veronica Fusaro",
+    "song": "Alice",
+    "query": "track:Alice artist:Veronica Fusaro",
+    "candidates": [
+      {
+        "spotifyTrackId": "4n1hRQ4uhTLhc1XaJFFofK",
+        "name": "Alice - ESC Version",
+        "artists": "Veronica Fusaro",
+        "album": "Alice (ESC Version)",
+        "releaseDate": "2026-03-11",
+        "popularity": 59,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/4n1hRQ4uhTLhc1XaJFFofK"
+      },
+      {
+        "spotifyTrackId": "3nCpiWgn5Z2pp24jqhMgAX",
+        "name": "Alice",
+        "artists": "Veronica Fusaro",
+        "album": "Looking for Connection",
+        "releaseDate": "2025-10-24",
+        "popularity": 41,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/3nCpiWgn5Z2pp24jqhMgAX"
+      },
+      {
+        "spotifyTrackId": "7lqXYFsfKH7yevUBmCYOE2",
+        "name": "Alice - Eurovision 2026 - Switzerland / Karaoke",
+        "artists": "Veronica Fusaro",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 14,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/7lqXYFsfKH7yevUBmCYOE2"
+      }
+    ]
+  },
+  {
+    "country": "Gran Bretagna",
+    "artist": "Look Mum No Computer",
+    "song": "Eins Zwei Drei",
+    "query": "track:Eins Zwei Drei artist:Look Mum No Computer",
+    "candidates": [
+      {
+        "spotifyTrackId": "26xlJAlQoCMbnAWd0sGCQf",
+        "name": "Eins, Zwei, Drei",
+        "artists": "LOOK MUM NO COMPUTER",
+        "album": "Eins, Zwei, Drei",
+        "releaseDate": "2026-03-06",
+        "popularity": 59,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/26xlJAlQoCMbnAWd0sGCQf"
+      },
+      {
+        "spotifyTrackId": "7p6saJkWsA1a4U5k1p7riR",
+        "name": "Eins, Zwei, Drei - Eurovision 2026 - United Kingdom / Karaoke",
+        "artists": "LOOK MUM NO COMPUTER",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 17,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/7p6saJkWsA1a4U5k1p7riR"
+      }
+    ]
+  },
+  {
+    "country": "Malta",
+    "artist": "AIDAN",
+    "song": "Bella",
+    "query": "track:Bella artist:AIDAN",
+    "candidates": [
+      {
+        "spotifyTrackId": "6xMZVKtQ76THTiJBntzmwz",
+        "name": "Bella",
+        "artists": "AIDAN",
+        "album": "Bella",
+        "releaseDate": "2026-01-02",
+        "popularity": 57,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/6xMZVKtQ76THTiJBntzmwz"
+      },
+      {
+        "spotifyTrackId": "28frhMC0jCYcLIeMeu6x4C",
+        "name": "Bella",
+        "artists": "AIDAN",
+        "album": "Cowboys Don't Cry",
+        "releaseDate": "2026-03-20",
+        "popularity": 47,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/28frhMC0jCYcLIeMeu6x4C"
+      },
+      {
+        "spotifyTrackId": "2iEkpfJjy0IpHPdx4S6qiV",
+        "name": "All You Can Do Is Try (Bella Boo Remix)",
+        "artists": "Joshua Idehen, Bella Boo",
+        "album": "All You Can Do Is Try",
+        "releaseDate": "2024-06-14",
+        "popularity": 11,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/2iEkpfJjy0IpHPdx4S6qiV"
+      },
+      {
+        "spotifyTrackId": "2ATA49K1IJ38GQCdEIFrtf",
+        "name": "Bellakita",
+        "artists": "JOSS, Aidan Remedios, Pipo the Producer",
+        "album": "Bellakita",
+        "releaseDate": "2025-10-24",
+        "popularity": 2,
+        "explicit": true,
+        "url": "https://open.spotify.com/track/2ATA49K1IJ38GQCdEIFrtf"
+      },
+      {
+        "spotifyTrackId": "2NwP4sE8iaZuNLUIB77Goe",
+        "name": "Bellaka",
+        "artists": "Aidano Nr",
+        "album": "Bellaka",
+        "releaseDate": "2022-09-09",
+        "popularity": 0,
+        "explicit": true,
+        "url": "https://open.spotify.com/track/2NwP4sE8iaZuNLUIB77Goe"
+      }
+    ]
+  },
+  {
+    "country": "Polonia",
+    "artist": "Alicja",
+    "song": "Pray",
+    "query": "track:Pray artist:Alicja",
+    "candidates": [
+      {
+        "spotifyTrackId": "4SbMcQYjfmirlObF27nXtf",
+        "name": "Pray",
+        "artists": "ALICJA",
+        "album": "Pray",
+        "releaseDate": "2026-02-05",
+        "popularity": 58,
+        "explicit": true,
+        "url": "https://open.spotify.com/track/4SbMcQYjfmirlObF27nXtf"
+      },
+      {
+        "spotifyTrackId": "3qjA2jlCJBVrMm1vsVdAE4",
+        "name": "Pray - Eurovision 2026 - Poland / Karaoke",
+        "artists": "ALICJA",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 18,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/3qjA2jlCJBVrMm1vsVdAE4"
+      },
+      {
+        "spotifyTrackId": "2ZkhRsT21g3v1bJfZhFNRT",
+        "name": "Prayer",
+        "artists": "Stanisław Moniuszko, Elzbieta Tyszecka, Alicja Barbara Panek",
+        "album": "Stanisław Moniuszko - Songs",
+        "releaseDate": "2020-01-01",
+        "popularity": 0,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/2ZkhRsT21g3v1bJfZhFNRT"
+      }
+    ]
+  },
+  {
+    "country": "Moldova",
+    "artist": "Satoshi",
+    "song": "Viva, Moldova!",
+    "query": "track:Viva, Moldova! artist:Satoshi",
+    "candidates": [
+      {
+        "spotifyTrackId": "3slA6oMqkypLVUkEjk2xfQ",
+        "name": "Viva, Moldova!",
+        "artists": "Satoshi",
+        "album": "Viva, Moldova!",
+        "releaseDate": "2026-03-19",
+        "popularity": 60,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/3slA6oMqkypLVUkEjk2xfQ"
+      },
+      {
+        "spotifyTrackId": "4ACK2j0DI7WdrvrQys6uQj",
+        "name": "Viva, Moldova! - Hardstyle Remix",
+        "artists": "Satoshi",
+        "album": "Viva, Moldova! (Hardstyle Remix)",
+        "releaseDate": "2026-04-07",
+        "popularity": 38,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/4ACK2j0DI7WdrvrQys6uQj"
+      },
+      {
+        "spotifyTrackId": "7x3DOfuDjLn7RreU53p4nX",
+        "name": "Viva Moldova! - Eurovision 2026 - Moldova / Karaoke",
+        "artists": "Satoshi",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 16,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/7x3DOfuDjLn7RreU53p4nX"
+      }
+    ]
+  },
+  {
+    "country": "Germania",
+    "artist": "Sarah Engels",
+    "song": "Fire",
+    "query": "track:Fire artist:Sarah Engels",
+    "candidates": [
+      {
+        "spotifyTrackId": "2j5D20BxsN7xl11KcnLyHP",
+        "name": "Fire",
+        "artists": "Sarah Engels",
+        "album": "Fire",
+        "releaseDate": "2026-01-30",
+        "popularity": 65,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/2j5D20BxsN7xl11KcnLyHP"
+      },
+      {
+        "spotifyTrackId": "6QO2ZYgcAoqSBM0yZkQW1T",
+        "name": "Fire - VIZE Remix",
+        "artists": "Sarah Engels, VIZE",
+        "album": "Fire (VIZE Remix)",
+        "releaseDate": "2026-04-24",
+        "popularity": 37,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/6QO2ZYgcAoqSBM0yZkQW1T"
+      },
+      {
+        "spotifyTrackId": "137g1hmfq9a0oOFEBELuZJ",
+        "name": "Fire",
+        "artists": "Sarah Engels",
+        "album": "Fire (VIZE Remix)",
+        "releaseDate": "2026-04-24",
+        "popularity": 14,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/137g1hmfq9a0oOFEBELuZJ"
+      },
+      {
+        "spotifyTrackId": "4vOCyoJU2nCu1EfhIuB8FG",
+        "name": "Fire",
+        "artists": "Sarah Engels",
+        "album": "Pop Hits 2026 by Digster Pop",
+        "releaseDate": "2026-03-20",
+        "popularity": 3,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/4vOCyoJU2nCu1EfhIuB8FG"
+      }
+    ]
+  },
+  {
+    "country": "Belgio",
+    "artist": "Essyla",
+    "song": "Dancing on the Ice",
+    "query": "track:Dancing on the Ice artist:Essyla",
+    "candidates": [
+      {
+        "spotifyTrackId": "1u0WYHtNFrAyzgybCDK861",
+        "name": "Dancing on the ice",
+        "artists": "Essyla",
+        "album": "Dancing on the ice",
+        "releaseDate": "2026-02-20",
+        "popularity": 60,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/1u0WYHtNFrAyzgybCDK861"
+      },
+      {
+        "spotifyTrackId": "2pRwu8mY9lzkLRPFQWv595",
+        "name": "Dancing On The Ice - Eurovision 2026 - Belgium / Karaoke",
+        "artists": "Essyla",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 18,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/2pRwu8mY9lzkLRPFQWv595"
+      }
+    ]
+  },
+  {
+    "country": "Lettonia",
+    "artist": "Atvara",
+    "song": "Ēnā",
+    "query": "track:Ēnā artist:Atvara",
+    "candidates": [
+      {
+        "spotifyTrackId": "5jrN6fnBH38Bh0IQJnjiUJ",
+        "name": "Ēnā",
+        "artists": "Atvara",
+        "album": "Ēnā",
+        "releaseDate": "2025-11-27",
+        "popularity": 55,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/5jrN6fnBH38Bh0IQJnjiUJ"
+      },
+      {
+        "spotifyTrackId": "1YGnRoMEGrjVr5j07hJLQJ",
+        "name": "Ēnā - Eurovision 2026 - Latvia / Karaoke",
+        "artists": "Atvara",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 15,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/1YGnRoMEGrjVr5j07hJLQJ"
+      }
+    ]
+  },
+  {
+    "country": "Armenia",
+    "artist": "Simón",
+    "song": "Paloma rumba",
+    "query": "track:Paloma rumba artist:Simón",
+    "candidates": [
+      {
+        "spotifyTrackId": "4GdU371yp4pDPleTAXoq4g",
+        "name": "Paloma Rumba",
+        "artists": "Simon",
+        "album": "Paloma Rumba",
+        "releaseDate": "2026-03-20",
+        "popularity": 56,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/4GdU371yp4pDPleTAXoq4g"
+      },
+      {
+        "spotifyTrackId": "3IR5UsE1agMRwUvntZIwN9",
+        "name": "Paloma Rumba - Eurovision 2026 - Armenia / Karaoke",
+        "artists": "Simon",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 15,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/3IR5UsE1agMRwUvntZIwN9"
+      }
+    ]
+  },
+  {
+    "country": "Austria",
+    "artist": "Cosmó",
+    "song": "Tanzschein",
+    "query": "track:Tanzschein artist:Cosmó",
+    "candidates": [
+      {
+        "spotifyTrackId": "6P4wvzxJJZR7cVs1kFXL3q",
+        "name": "TANZSCHEIN",
+        "artists": "COSMÓ",
+        "album": "TANZSCHEIN",
+        "releaseDate": "2026-02-06",
+        "popularity": 62,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/6P4wvzxJJZR7cVs1kFXL3q"
+      },
+      {
+        "spotifyTrackId": "0O8MwjUbHpUWjv2Cg0fhQG",
+        "name": "TANZSCHEIN - Eurovision 2026 - Austria / Karaoke",
+        "artists": "COSMÓ",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 20,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/0O8MwjUbHpUWjv2Cg0fhQG"
+      }
+    ]
+  },
+  {
+    "country": "Estonia",
+    "artist": "Vanilla Ninja",
+    "song": "Too Epic to Be True",
+    "query": "track:Too Epic to Be True artist:Vanilla Ninja",
+    "candidates": [
+      {
+        "spotifyTrackId": "3Js1kS52KXZsmRU6qFLH60",
+        "name": "Too Epic To Be True",
+        "artists": "Vanilla Ninja",
+        "album": "Too Epic To Be True / Are You Ready To Go",
+        "releaseDate": "2025-12-05",
+        "popularity": 55,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/3Js1kS52KXZsmRU6qFLH60"
+      },
+      {
+        "spotifyTrackId": "75EeojVhORxASLNtnGI6IU",
+        "name": "Too Epic To Be True - ESC Version",
+        "artists": "Vanilla Ninja",
+        "album": "Too Epic To Be True (ESC Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 41,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/75EeojVhORxASLNtnGI6IU"
+      },
+      {
+        "spotifyTrackId": "6w5gM3JEDP5CzTThYxx96c",
+        "name": "Too Epic To Be True - Eurovision 2026 - Estonia / Karaoke",
+        "artists": "Vanilla Ninja",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 15,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/6w5gM3JEDP5CzTThYxx96c"
+      }
+    ]
+  },
+  {
+    "country": "Portogallo",
+    "artist": "Bandidos do Cante",
+    "song": "Rosa",
+    "query": "track:Rosa artist:Bandidos do Cante",
+    "candidates": [
+      {
+        "spotifyTrackId": "03Oz6PWplRogAQJgnFuoJ7",
+        "name": "Rosa",
+        "artists": "Bandidos do Cante",
+        "album": "Festival da Canção 2026",
+        "releaseDate": "2026-01-22",
+        "popularity": 55,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/03Oz6PWplRogAQJgnFuoJ7"
+      },
+      {
+        "spotifyTrackId": "4XoqOz0oZHTV09a6NBfkJH",
+        "name": "Rosa - Eurovision 2026 - Portugal / Karaoke",
+        "artists": "Bandidos do Cante",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 12,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/4XoqOz0oZHTV09a6NBfkJH"
+      }
+    ]
+  },
+  {
+    "country": "Norvegia",
+    "artist": "Jonas Lovv",
+    "song": "ya ya ya",
+    "query": "track:ya ya ya artist:Jonas Lovv",
+    "candidates": [
+      {
+        "spotifyTrackId": "0BDJRKqx8Qj6EmM5o9P5Vr",
+        "name": "Ya Ya Ya",
+        "artists": "JONAS LOVV",
+        "album": "Ya Ya Ya",
+        "releaseDate": "2026-01-26",
+        "popularity": 62,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/0BDJRKqx8Qj6EmM5o9P5Vr"
+      },
+      {
+        "spotifyTrackId": "7DmHygpluvHiGpIiPvDuNI",
+        "name": "Ya Ya Ya - Eurovision 2026 - Norway / Karaoke",
+        "artists": "JONAS LOVV",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 13,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/7DmHygpluvHiGpIiPvDuNI"
+      }
+    ]
+  },
+  {
+    "country": "Azerbaijan",
+    "artist": "Jiva",
+    "song": "Just Go",
+    "query": "track:Just Go artist:Jiva",
+    "candidates": [
+      {
+        "spotifyTrackId": "3MdXycj2PnW7KBiYSzLVxD",
+        "name": "Just Go",
+        "artists": "JIVA",
+        "album": "Just Go",
+        "releaseDate": "2026-03-10",
+        "popularity": 52,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/3MdXycj2PnW7KBiYSzLVxD"
+      },
+      {
+        "spotifyTrackId": "4ve6xluQUmo8LTS10widIX",
+        "name": "It Just Won't Go",
+        "artists": "Jiva",
+        "album": "It Just Won't Go",
+        "releaseDate": "2025-11-28",
+        "popularity": 0,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/4ve6xluQUmo8LTS10widIX"
+      },
+      {
+        "spotifyTrackId": "7lXddX0VFoCnuWCUbIlnIK",
+        "name": "Just Go - Rock Version",
+        "artists": "JIVA",
+        "album": "Just Go (Rock Version)",
+        "releaseDate": "2026-04-03",
+        "popularity": 27,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/7lXddX0VFoCnuWCUbIlnIK"
+      }
+    ]
+  },
+  {
+    "country": "Croazia",
+    "artist": "Lelek",
+    "song": "Andromeda",
+    "query": "track:Andromeda artist:Lelek",
+    "candidates": [
+      {
+        "spotifyTrackId": "3bTsAnErZrtBoUfORcTDTo",
+        "name": "Andromeda",
+        "artists": "LELEK",
+        "album": "Andromeda",
+        "releaseDate": "2026-01-09",
+        "popularity": 61,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/3bTsAnErZrtBoUfORcTDTo"
+      },
+      {
+        "spotifyTrackId": "15eT9Cjhn7jsF4kBnxDT5n",
+        "name": "Andromeda - Eurovision 2026 - Croatia / Karaoke",
+        "artists": "LELEK",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 16,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/15eT9Cjhn7jsF4kBnxDT5n"
+      },
+      {
+        "spotifyTrackId": "5UKpqXoKhxvSVudUNVnExX",
+        "name": "Andromeda - Acoustic",
+        "artists": "LELEK",
+        "album": "Andromeda (Acoustic)",
+        "releaseDate": "2026-03-25",
+        "popularity": 29,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/5UKpqXoKhxvSVudUNVnExX"
+      },
+      {
+        "spotifyTrackId": "3i6dH8XsAZFKLFkH7Rjcve",
+        "name": "Andromeda - Instrumental",
+        "artists": "LELEK",
+        "album": "Andromeda (Instrumental)",
+        "releaseDate": "2026-03-06",
+        "popularity": 25,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/3i6dH8XsAZFKLFkH7Rjcve"
+      }
+    ]
+  },
+  {
+    "country": "Georgia",
+    "artist": "Bzikebi",
+    "song": "On Replay",
+    "query": "track:On Replay artist:Bzikebi",
+    "candidates": [
+      {
+        "spotifyTrackId": "4ybdkbEdZ2JwXFbNaRbBIY",
+        "name": "On Replay",
+        "artists": "Bzikebi",
+        "album": "On Replay",
+        "releaseDate": "2026-03-12",
+        "popularity": 59,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/4ybdkbEdZ2JwXFbNaRbBIY"
+      },
+      {
+        "spotifyTrackId": "74dVrmzBjg2VaaK1MQA7KU",
+        "name": "On Replay - Eurovision 2026 - Georgia / Karaoke",
+        "artists": "Bzikebi",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 17,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/74dVrmzBjg2VaaK1MQA7KU"
+      },
+      {
+        "spotifyTrackId": "1EqYRNtieJPflZAQRRZY8m",
+        "name": "On Replay (Instrumental)",
+        "artists": "Bzikebi",
+        "album": "On Replay (Instrumental)",
+        "releaseDate": "2026-03-15",
+        "popularity": 20,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/1EqYRNtieJPflZAQRRZY8m"
+      }
+    ]
+  },
+  {
+    "country": "Lituania",
+    "artist": "Lion Ceccan",
+    "song": "Solo Quieromas",
+    "query": "track:Solo Quieromas artist:Lion Ceccan",
+    "candidates": []
+  },
+  {
+    "country": "Lussemburgo",
+    "artist": "Eva Marija",
+    "song": "Mother Nature",
+    "query": "track:Mother Nature artist:Eva Marija",
+    "candidates": [
+      {
+        "spotifyTrackId": "4kYfZeuXXmCWLvhnPIjyr1",
+        "name": "Mother Nature",
+        "artists": "Eva Marija",
+        "album": "Mother Nature",
+        "releaseDate": "2025-12-12",
+        "popularity": 59,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/4kYfZeuXXmCWLvhnPIjyr1"
+      },
+      {
+        "spotifyTrackId": "3D1rEZxdISpVVvL4PiokBm",
+        "name": "Mother Nature - Eurovision 2026 - Luxembourg / Karaoke",
+        "artists": "Eva Marija",
+        "album": "Eurovision Song Contest Vienna 2026 (Karaoke Version)",
+        "releaseDate": "2026-04-17",
+        "popularity": 15,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/3D1rEZxdISpVVvL4PiokBm"
+      }
+    ]
+  },
+  {
+    "country": "Montenegro",
+    "artist": "Tamara Živković",
+    "song": "Nova Zora",
+    "query": "track:Nova Zora artist:Tamara Živković",
+    "candidates": [
+      {
+        "spotifyTrackId": "3PGOiXT00ISVuUgr14m079",
+        "name": "Nova Zora (Eurovision 2026)",
+        "artists": "Tamara Živković",
+        "album": "Nova Zora (Eurovision 2026)",
+        "releaseDate": "2026-03-08",
+        "popularity": 58,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/3PGOiXT00ISVuUgr14m079"
+      },
+      {
+        "spotifyTrackId": "2hVPI1WHApxexm7tUfTdcw",
+        "name": "Nova Zora - Orchestral",
+        "artists": "Tamara Živković",
+        "album": "Nova Zora (Eurovision 2026)",
+        "releaseDate": "2026-04-15",
+        "popularity": 22,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/2hVPI1WHApxexm7tUfTdcw"
+      },
+      {
+        "spotifyTrackId": "0L0FTVtuh7tVHSfdYzztmL",
+        "name": "Nova Zora - Montesong 2025",
+        "artists": "Tamara Živković",
+        "album": "Nova Zora - Montesong 2025",
+        "releaseDate": "2025-11-27",
+        "popularity": 45,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/0L0FTVtuh7tVHSfdYzztmL"
+      },
+      {
+        "spotifyTrackId": "42oeSF9g0J1AGVjJEGiO7K",
+        "name": "Nova Zora (Eurovision 2026)",
+        "artists": "Tamara Živković",
+        "album": "Nova Zora (Eurovision 2026)",
+        "releaseDate": "2026-04-15",
+        "popularity": 17,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/42oeSF9g0J1AGVjJEGiO7K"
+      },
+      {
+        "spotifyTrackId": "7kEduYcAY0o1zGnIUdsIJ5",
+        "name": "Nova Zora - English Version",
+        "artists": "Tamara Živković",
+        "album": "Nova Zora (Eurovision 2026)",
+        "releaseDate": "2026-04-15",
+        "popularity": 11,
+        "explicit": false,
+        "url": "https://open.spotify.com/track/7kEduYcAY0o1zGnIUdsIJ5"
+      }
+    ]
+  },
+  {
+    "country": "San Marino",
+    "artist": "Senhit feat. Boy George",
+    "song": "Superstar",
+    "query": "track:Superstar artist:Senhit feat. Boy George",
+    "candidates": []
+  }
+]

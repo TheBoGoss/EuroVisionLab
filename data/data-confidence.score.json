@@ -1,0 +1,650 @@
+[
+  {
+    "country": "Albania",
+    "artist": "Alis",
+    "song": "Nân",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Armenia",
+    "artist": "Simón",
+    "song": "Paloma rumba",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Azerbaijan",
+    "artist": "Jiva",
+    "song": "Just Go",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Belgio",
+    "artist": "Essyla",
+    "song": "Dancing on the Ice",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Croazia",
+    "artist": "Lelek",
+    "song": "Andromeda",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Estonia",
+    "artist": "Vanilla Ninja",
+    "song": "Too Epic to Be True",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Georgia",
+    "artist": "Bzikebi",
+    "song": "On Replay",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Germania",
+    "artist": "Sarah Engels",
+    "song": "Fire",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Gran Bretagna",
+    "artist": "Look Mum No Computer",
+    "song": "Eins Zwei Drei",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Lettonia",
+    "artist": "Atvara",
+    "song": "Ēnā",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Lituania",
+    "artist": "Lion Ceccan",
+    "song": "Solo Quieromas",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Lussemburgo",
+    "artist": "Eva Marija",
+    "song": "Mother Nature",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Moldova",
+    "artist": "Satoshi",
+    "song": "Viva, Moldova!",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Montenegro",
+    "artist": "Tamara Živković",
+    "song": "Nova Zora",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Norvegia",
+    "artist": "Jonas Lovv",
+    "song": "ya ya ya",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Polonia",
+    "artist": "Alicja",
+    "song": "Pray",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Rep Ceca",
+    "artist": "Daniel Zizica",
+    "song": "Cross Roads",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 14,
+      "youtubeHoursObserved": 32.17,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "San Marino",
+    "artist": "Senhit feat. Boy George",
+    "song": "Superstar",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Svizzera",
+    "artist": "Veronica Fusaro",
+    "song": "Alice",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Ucraina",
+    "artist": "Leléka",
+    "song": "Ridnym",
+    "dataConfidenceScore": 87,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 15,
+      "youtubeHoursObserved": 32.34,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "ore osservate YouTube ancora poche",
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Australia",
+    "artist": "Delta Goodrem",
+    "song": "Eclipse",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 28,
+      "youtubeHoursObserved": 102.27,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Austria",
+    "artist": "Cosmó",
+    "song": "Tanzschein",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 28,
+      "youtubeHoursObserved": 102.27,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Bulgaria",
+    "artist": "Dara",
+    "song": "Bangaranga",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 28,
+      "youtubeHoursObserved": 102.27,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Cipro",
+    "artist": "Antigoni",
+    "song": "Jalla",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 28,
+      "youtubeHoursObserved": 102.27,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Danimarca",
+    "artist": "Søren Torpegaard Lund",
+    "song": "Før vi går hjem",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 28,
+      "youtubeHoursObserved": 102.27,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Finlandia",
+    "artist": "Linda Lampenius & pp",
+    "song": "Liekinheitin",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 28,
+      "youtubeHoursObserved": 102.27,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Francia",
+    "artist": "Monroe",
+    "song": "Regarde !",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 28,
+      "youtubeHoursObserved": 102.27,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Grecia",
+    "artist": "Akylas",
+    "song": "Ferto",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 28,
+      "youtubeHoursObserved": 102.27,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Israele",
+    "artist": "Noam Bettan",
+    "song": "Michelle",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 28,
+      "youtubeHoursObserved": 102.27,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Malta",
+    "artist": "AIDAN",
+    "song": "Bella",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 28,
+      "youtubeHoursObserved": 102.27,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Portogallo",
+    "artist": "Bandidos do Cante",
+    "song": "Rosa",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 28,
+      "youtubeHoursObserved": 102.27,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Romania",
+    "artist": "Alexandra Căpitănescu",
+    "song": "Choke Me",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 28,
+      "youtubeHoursObserved": 102.27,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Serbia",
+    "artist": "Lavina",
+    "song": "Kraj mene",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 28,
+      "youtubeHoursObserved": 102.27,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Svezia",
+    "artist": "FELICIA",
+    "song": "My system",
+    "dataConfidenceScore": 95,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 28,
+      "youtubeHoursObserved": 102.27,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": false
+    },
+    "warnings": [
+      "performance score mancante o debole"
+    ]
+  },
+  {
+    "country": "Italia",
+    "artist": "Sal Da Vinci",
+    "song": "Per Sempre si",
+    "dataConfidenceScore": 100,
+    "confidenceBand": "alta",
+    "components": {
+      "hasYoutubeLatest": true,
+      "youtubeSnapshots": 28,
+      "youtubeHoursObserved": 102.27,
+      "hasSpotifyLatest": true,
+      "hasJurySignal": true,
+      "hasPerformanceScore": true
+    },
+    "warnings": []
+  }
+]

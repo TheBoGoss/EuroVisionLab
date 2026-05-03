@@ -1,0 +1,782 @@
+[
+  {
+    "country": "Svezia",
+    "artist": "FELICIA",
+    "song": "My system",
+    "historyScore": 100,
+    "historyBand": "storico_forte",
+    "appearances": 3,
+    "bestRank": 1,
+    "averageRank": 4.67,
+    "averagePoints": 359.33,
+    "top3Count": 1,
+    "top5Count": 2,
+    "top10Count": 3,
+    "years": [
+      2025,
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 3 recente",
+      "top 5 ricorrente",
+      "sempre top 10 nel triennio",
+      "media piazzamento molto alta"
+    ]
+  },
+  {
+    "country": "Israele",
+    "artist": "Noam Bettan",
+    "song": "Michelle",
+    "historyScore": 100,
+    "historyBand": "storico_forte",
+    "appearances": 3,
+    "bestRank": 2,
+    "averageRank": 3.33,
+    "averagePoints": 364.67,
+    "top3Count": 2,
+    "top5Count": 3,
+    "top10Count": 3,
+    "years": [
+      2025,
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in tutte le ultime 3 finali",
+      "top 3 ricorrente",
+      "top 5 ricorrente",
+      "sempre top 10 nel triennio",
+      "media piazzamento molto alta"
+    ]
+  },
+  {
+    "country": "Ucraina",
+    "artist": "Leléka",
+    "song": "Ridnym",
+    "historyScore": 92,
+    "historyBand": "storico_forte",
+    "appearances": 3,
+    "bestRank": 3,
+    "averageRank": 6,
+    "averagePoints": 304.67,
+    "top3Count": 1,
+    "top5Count": 1,
+    "top10Count": 3,
+    "years": [
+      2025,
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 3 recente",
+      "almeno una top 5 recente",
+      "sempre top 10 nel triennio",
+      "media piazzamento molto alta"
+    ]
+  },
+  {
+    "country": "Italia",
+    "artist": "Sal Da Vinci",
+    "song": "Per Sempre si",
+    "historyScore": 86,
+    "historyBand": "storico_forte",
+    "appearances": 3,
+    "bestRank": 4,
+    "averageRank": 5.33,
+    "averagePoints": 291.33,
+    "top3Count": 0,
+    "top5Count": 2,
+    "top10Count": 3,
+    "years": [
+      2025,
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in tutte le ultime 3 finali",
+      "top 5 ricorrente",
+      "sempre top 10 nel triennio",
+      "media piazzamento molto alta"
+    ]
+  },
+  {
+    "country": "Svizzera",
+    "artist": "Veronica Fusaro",
+    "song": "Alice",
+    "historyScore": 81,
+    "historyBand": "storico_forte",
+    "appearances": 3,
+    "bestRank": 1,
+    "averageRank": 10.33,
+    "averagePoints": 299,
+    "top3Count": 1,
+    "top5Count": 1,
+    "top10Count": 2,
+    "years": [
+      2025,
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 3 recente",
+      "almeno una top 5 recente",
+      "due top 10 recenti",
+      "media piazzamento buona"
+    ]
+  },
+  {
+    "country": "Estonia",
+    "artist": "Vanilla Ninja",
+    "song": "Too Epic to Be True",
+    "historyScore": 81,
+    "historyBand": "storico_forte",
+    "appearances": 3,
+    "bestRank": 3,
+    "averageRank": 10.33,
+    "averagePoints": 187,
+    "top3Count": 1,
+    "top5Count": 1,
+    "top10Count": 2,
+    "years": [
+      2025,
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 3 recente",
+      "almeno una top 5 recente",
+      "due top 10 recenti",
+      "media piazzamento buona"
+    ]
+  },
+  {
+    "country": "Finlandia",
+    "artist": "Linda Lampenius & pp",
+    "song": "Liekinheitin",
+    "historyScore": 75,
+    "historyBand": "storico_forte",
+    "appearances": 3,
+    "bestRank": 2,
+    "averageRank": 10.67,
+    "averagePoints": 253.33,
+    "top3Count": 1,
+    "top5Count": 1,
+    "top10Count": 1,
+    "years": [
+      2025,
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 3 recente",
+      "almeno una top 5 recente",
+      "una top 10 recente",
+      "media piazzamento buona"
+    ]
+  },
+  {
+    "country": "Croazia",
+    "artist": "Lelek",
+    "song": "Andromeda",
+    "historyScore": 69,
+    "historyBand": "storico_buono",
+    "appearances": 2,
+    "bestRank": 2,
+    "averageRank": 7.5,
+    "averagePoints": 335,
+    "top3Count": 1,
+    "top5Count": 1,
+    "top10Count": 1,
+    "years": [
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in 2 delle ultime 3 finali",
+      "almeno una top 3 recente",
+      "almeno una top 5 recente",
+      "una top 10 recente",
+      "media piazzamento buona"
+    ]
+  },
+  {
+    "country": "Austria",
+    "artist": "Cosmó",
+    "song": "Tanzschein",
+    "historyScore": 68,
+    "historyBand": "storico_buono",
+    "appearances": 3,
+    "bestRank": 1,
+    "averageRank": 13.33,
+    "averagePoints": 193.33,
+    "top3Count": 1,
+    "top5Count": 1,
+    "top10Count": 1,
+    "years": [
+      2025,
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 3 recente",
+      "almeno una top 5 recente",
+      "una top 10 recente"
+    ]
+  },
+  {
+    "country": "Francia",
+    "artist": "Monroe",
+    "song": "Regarde !",
+    "historyScore": 67,
+    "historyBand": "storico_buono",
+    "appearances": 3,
+    "bestRank": 4,
+    "averageRank": 9,
+    "averagePoints": 259.67,
+    "top3Count": 0,
+    "top5Count": 1,
+    "top10Count": 2,
+    "years": [
+      2025,
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 5 recente",
+      "due top 10 recenti",
+      "media piazzamento buona"
+    ]
+  },
+  {
+    "country": "Norvegia",
+    "artist": "Jonas Lovv",
+    "song": "ya ya ya",
+    "historyScore": 54,
+    "historyBand": "storico_medio",
+    "appearances": 3,
+    "bestRank": 5,
+    "averageRank": 16,
+    "averagePoints": 124.33,
+    "top3Count": 0,
+    "top5Count": 1,
+    "top10Count": 1,
+    "years": [
+      2025,
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in tutte le ultime 3 finali",
+      "almeno una top 5 recente",
+      "una top 10 recente"
+    ]
+  },
+  {
+    "country": "Grecia",
+    "artist": "Akylas",
+    "song": "Ferto",
+    "historyScore": 45,
+    "historyBand": "storico_medio",
+    "appearances": 2,
+    "bestRank": 6,
+    "averageRank": 8.5,
+    "averagePoints": 178.5,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 1,
+    "years": [
+      2025,
+      2024
+    ],
+    "reasons": [
+      "presente in 2 delle ultime 3 finali",
+      "una top 10 recente",
+      "media piazzamento buona"
+    ]
+  },
+  {
+    "country": "Armenia",
+    "artist": "Simón",
+    "song": "Paloma rumba",
+    "historyScore": 44,
+    "historyBand": "storico_medio",
+    "appearances": 3,
+    "bestRank": 8,
+    "averageRank": 14,
+    "averagePoints": 125.67,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 1,
+    "years": [
+      2025,
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in tutte le ultime 3 finali",
+      "una top 10 recente"
+    ]
+  },
+  {
+    "country": "Portogallo",
+    "artist": "Bandidos do Cante",
+    "song": "Rosa",
+    "historyScore": 44,
+    "historyBand": "storico_medio",
+    "appearances": 3,
+    "bestRank": 10,
+    "averageRank": 18,
+    "averagePoints": 87,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 1,
+    "years": [
+      2025,
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in tutte le ultime 3 finali",
+      "una top 10 recente"
+    ]
+  },
+  {
+    "country": "Australia",
+    "artist": "Delta Goodrem",
+    "song": "Eclipse",
+    "historyScore": 39,
+    "historyBand": "storico_medio",
+    "appearances": 1,
+    "bestRank": 9,
+    "averageRank": 9,
+    "averagePoints": 151,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 1,
+    "years": [
+      2023
+    ],
+    "reasons": [
+      "presente in 1 delle ultime 3 finali",
+      "una top 10 recente",
+      "media piazzamento buona"
+    ]
+  },
+  {
+    "country": "Rep Ceca",
+    "artist": "Daniel Zizica",
+    "song": "Cross Roads",
+    "historyScore": 39,
+    "historyBand": "storico_medio",
+    "appearances": 1,
+    "bestRank": 10,
+    "averageRank": 10,
+    "averagePoints": 129,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 1,
+    "years": [
+      2023
+    ],
+    "reasons": [
+      "presente in 1 delle ultime 3 finali",
+      "una top 10 recente",
+      "media piazzamento buona"
+    ]
+  },
+  {
+    "country": "Belgio",
+    "artist": "Essyla",
+    "song": "Dancing on the Ice",
+    "historyScore": 39,
+    "historyBand": "storico_medio",
+    "appearances": 1,
+    "bestRank": 7,
+    "averageRank": 7,
+    "averagePoints": 182,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 1,
+    "years": [
+      2023
+    ],
+    "reasons": [
+      "presente in 1 delle ultime 3 finali",
+      "una top 10 recente",
+      "media piazzamento buona"
+    ]
+  },
+  {
+    "country": "Albania",
+    "artist": "Alis",
+    "song": "Nân",
+    "historyScore": 38,
+    "historyBand": "storico_medio",
+    "appearances": 2,
+    "bestRank": 8,
+    "averageRank": 15,
+    "averagePoints": 147,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 1,
+    "years": [
+      2025,
+      2023
+    ],
+    "reasons": [
+      "presente in 2 delle ultime 3 finali",
+      "una top 10 recente"
+    ]
+  },
+  {
+    "country": "Gran Bretagna",
+    "artist": "Look Mum No Computer",
+    "song": "Eins Zwei Drei",
+    "historyScore": 38,
+    "historyBand": "storico_medio",
+    "appearances": 3,
+    "bestRank": 18,
+    "averageRank": 20.67,
+    "averagePoints": 52.67,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [
+      2025,
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in tutte le ultime 3 finali"
+    ]
+  },
+  {
+    "country": "Germania",
+    "artist": "Sarah Engels",
+    "song": "Fire",
+    "historyScore": 38,
+    "historyBand": "storico_medio",
+    "appearances": 3,
+    "bestRank": 12,
+    "averageRank": 17.67,
+    "averagePoints": 95.33,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [
+      2025,
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in tutte le ultime 3 finali"
+    ]
+  },
+  {
+    "country": "Lituania",
+    "artist": "Lion Ceccan",
+    "song": "Solo Quieromas",
+    "historyScore": 38,
+    "historyBand": "storico_medio",
+    "appearances": 3,
+    "bestRank": 11,
+    "averageRank": 13.67,
+    "averagePoints": 104.33,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [
+      2025,
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in tutte le ultime 3 finali"
+    ]
+  },
+  {
+    "country": "Cipro",
+    "artist": "Antigoni",
+    "song": "Jalla",
+    "historyScore": 32,
+    "historyBand": "storico_debole",
+    "appearances": 2,
+    "bestRank": 12,
+    "averageRank": 13.5,
+    "averagePoints": 102,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in 2 delle ultime 3 finali"
+    ]
+  },
+  {
+    "country": "Serbia",
+    "artist": "Lavina",
+    "song": "Kraj mene",
+    "historyScore": 32,
+    "historyBand": "storico_debole",
+    "appearances": 2,
+    "bestRank": 17,
+    "averageRank": 20.5,
+    "averagePoints": 42,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [
+      2024,
+      2023
+    ],
+    "reasons": [
+      "presente in 2 delle ultime 3 finali"
+    ]
+  },
+  {
+    "country": "Polonia",
+    "artist": "Alicja",
+    "song": "Pray",
+    "historyScore": 32,
+    "historyBand": "storico_debole",
+    "appearances": 2,
+    "bestRank": 14,
+    "averageRank": 16.5,
+    "averagePoints": 124.5,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [
+      2025,
+      2023
+    ],
+    "reasons": [
+      "presente in 2 delle ultime 3 finali"
+    ]
+  },
+  {
+    "country": "Lettonia",
+    "artist": "Atvara",
+    "song": "Ēnā",
+    "historyScore": 32,
+    "historyBand": "storico_debole",
+    "appearances": 2,
+    "bestRank": 13,
+    "averageRank": 14.5,
+    "averagePoints": 111,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [
+      2025,
+      2024
+    ],
+    "reasons": [
+      "presente in 2 delle ultime 3 finali"
+    ]
+  },
+  {
+    "country": "Lussemburgo",
+    "artist": "Eva Marija",
+    "song": "Mother Nature",
+    "historyScore": 32,
+    "historyBand": "storico_debole",
+    "appearances": 2,
+    "bestRank": 13,
+    "averageRank": 17.5,
+    "averagePoints": 75,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [
+      2025,
+      2024
+    ],
+    "reasons": [
+      "presente in 2 delle ultime 3 finali"
+    ]
+  },
+  {
+    "country": "Danimarca",
+    "artist": "Søren Torpegaard Lund",
+    "song": "Før vi går hjem",
+    "historyScore": 26,
+    "historyBand": "storico_debole",
+    "appearances": 1,
+    "bestRank": 23,
+    "averageRank": 23,
+    "averagePoints": 47,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [
+      2025
+    ],
+    "reasons": [
+      "presente in 1 delle ultime 3 finali"
+    ]
+  },
+  {
+    "country": "Malta",
+    "artist": "AIDAN",
+    "song": "Bella",
+    "historyScore": 26,
+    "historyBand": "storico_debole",
+    "appearances": 1,
+    "bestRank": 17,
+    "averageRank": 17,
+    "averagePoints": 91,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [
+      2025
+    ],
+    "reasons": [
+      "presente in 1 delle ultime 3 finali"
+    ]
+  },
+  {
+    "country": "Moldova",
+    "artist": "Satoshi",
+    "song": "Viva, Moldova!",
+    "historyScore": 26,
+    "historyBand": "storico_debole",
+    "appearances": 1,
+    "bestRank": 18,
+    "averageRank": 18,
+    "averagePoints": 96,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [
+      2023
+    ],
+    "reasons": [
+      "presente in 1 delle ultime 3 finali"
+    ]
+  },
+  {
+    "country": "Georgia",
+    "artist": "Bzikebi",
+    "song": "On Replay",
+    "historyScore": 26,
+    "historyBand": "storico_debole",
+    "appearances": 1,
+    "bestRank": 21,
+    "averageRank": 21,
+    "averagePoints": 34,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [
+      2024
+    ],
+    "reasons": [
+      "presente in 1 delle ultime 3 finali"
+    ]
+  },
+  {
+    "country": "San Marino",
+    "artist": "Senhit feat. Boy George",
+    "song": "Superstar",
+    "historyScore": 26,
+    "historyBand": "storico_debole",
+    "appearances": 1,
+    "bestRank": 26,
+    "averageRank": 26,
+    "averagePoints": 27,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [
+      2025
+    ],
+    "reasons": [
+      "presente in 1 delle ultime 3 finali"
+    ]
+  },
+  {
+    "country": "Romania",
+    "artist": "Alexandra Căpitănescu",
+    "song": "Choke Me",
+    "historyScore": 20,
+    "historyBand": "storico_debole",
+    "appearances": 0,
+    "bestRank": null,
+    "averageRank": null,
+    "averagePoints": null,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [],
+    "reasons": [
+      "nessun dato storico recente nel dataset"
+    ]
+  },
+  {
+    "country": "Bulgaria",
+    "artist": "Dara",
+    "song": "Bangaranga",
+    "historyScore": 20,
+    "historyBand": "storico_debole",
+    "appearances": 0,
+    "bestRank": null,
+    "averageRank": null,
+    "averagePoints": null,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [],
+    "reasons": [
+      "nessun dato storico recente nel dataset"
+    ]
+  },
+  {
+    "country": "Azerbaijan",
+    "artist": "Jiva",
+    "song": "Just Go",
+    "historyScore": 20,
+    "historyBand": "storico_debole",
+    "appearances": 0,
+    "bestRank": null,
+    "averageRank": null,
+    "averagePoints": null,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [],
+    "reasons": [
+      "nessun dato storico recente nel dataset"
+    ]
+  },
+  {
+    "country": "Montenegro",
+    "artist": "Tamara Živković",
+    "song": "Nova Zora",
+    "historyScore": 20,
+    "historyBand": "storico_debole",
+    "appearances": 0,
+    "bestRank": null,
+    "averageRank": null,
+    "averagePoints": null,
+    "top3Count": 0,
+    "top5Count": 0,
+    "top10Count": 0,
+    "years": [],
+    "reasons": [
+      "nessun dato storico recente nel dataset"
+    ]
+  }
+]
